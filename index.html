@@ -30,15 +30,15 @@
 
     /* ── HEADER ── */
     header {
-      background: #1c2033;
-      border-bottom: 1px solid rgba(255,255,255,0.12);
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
       position: sticky; top: 0; z-index: 100;
     }
     .header-top {
       display: flex; align-items: center;
       padding: 10px 48px;
       gap: 48px;
-      border-bottom: 1px solid rgba(255,255,255,0.07);
+      border-bottom: 1px solid #e8edf4;
     }
 
     /* LOGO */
@@ -54,32 +54,32 @@
     .nav-top a, .nav-top .drop-btn {
       font-family: 'Montserrat', sans-serif;
       font-size: 0.72rem; font-weight: 700; letter-spacing: 0.8px;
-      text-transform: uppercase; color: rgba(255,255,255,0.75);
+      text-transform: uppercase; color: #2d3a4e;
       text-decoration: none; padding: 8px 14px;
       transition: color .2s; white-space: nowrap;
       background: none; border: none; cursor: pointer;
       display: flex; align-items: center; gap: 5px;
     }
-    .nav-top a:hover, .nav-top .drop-btn:hover { color: var(--cyan); }
-    .nav-top a.active { color: var(--white); }
+    .nav-top a:hover, .nav-top .drop-btn:hover { color: var(--cyan2); }
+    .nav-top a.active { color: var(--cyan2); }
 
     /* DROPDOWN */
     .drop-wrap { position: relative; }
     .drop-menu {
       display: none; position: absolute; top: 100%; left: 0;
-      background: #1e2128; border: 1px solid rgba(255,255,255,0.1);
+      background: #ffffff; border: 1px solid #e2e8f0;
       border-radius: var(--r); min-width: 200px;
-      box-shadow: 0 8px 32px rgba(0,0,0,0.4); z-index: 200;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.1); z-index: 200;
       padding: 6px 0;
     }
     .drop-wrap:hover .drop-menu { display: block; }
     .drop-menu a {
       display: block; padding: 9px 18px;
-      font-size: 0.8rem; font-weight: 500; color: rgba(255,255,255,0.55);
+      font-size: 0.8rem; font-weight: 500; color: #2d3a4e;
       text-decoration: none; transition: background .15s, color .15s;
       font-family: 'Inter', sans-serif; letter-spacing: 0; text-transform: none;
     }
-    .drop-menu a:hover { background: rgba(255,255,255,0.05); color: var(--cyan); }
+    .drop-menu a:hover { background: #f4f8ff; color: var(--cyan2); }
     .chevron { font-size: 0.6rem; }
 
     /* NAV ROW 2 */
@@ -87,32 +87,32 @@
     .header-bottom a {
       font-family: 'Montserrat', sans-serif;
       font-size: 0.72rem; font-weight: 700; letter-spacing: 0.8px;
-      text-transform: uppercase; color: rgba(255,255,255,0.6);
+      text-transform: uppercase; color: #5a6a80;
       text-decoration: none; padding: 10px 14px;
       transition: color .2s; white-space: nowrap;
     }
-    .header-bottom a:hover { color: var(--cyan); }
+    .header-bottom a:hover { color: var(--cyan2); }
 
     /* HAMBURGER */
     .hamburger {
       display: none; margin-left: auto; background: none; border: none; cursor: pointer;
       flex-direction: column; gap: 5px; padding: 4px;
     }
-    .hamburger span { display: block; width: 22px; height: 2px; background: rgba(255,255,255,0.6); border-radius: 2px; transition: all .3s; }
+    .hamburger span { display: block; width: 22px; height: 2px; background: #2d3a4e; border-radius: 2px; transition: all .3s; }
     .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
     .hamburger.open span:nth-child(2) { opacity: 0; }
     .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
     .mobile-nav {
-      display: none; flex-direction: column; background: #16191f;
-      border-top: 1px solid rgba(255,255,255,0.07); padding: 12px 24px;
+      display: none; flex-direction: column; background: #ffffff;
+      border-top: 1px solid #e2e8f0; padding: 12px 24px;
     }
     .mobile-nav.open { display: flex; }
     .mobile-nav a {
-      color: rgba(255,255,255,0.55); text-decoration: none; font-size: 0.88rem; font-weight: 600;
-      padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.06);
+      color: #2d3a4e; text-decoration: none; font-size: 0.88rem; font-weight: 600;
+      padding: 10px 0; border-bottom: 1px solid #eef2f7;
       font-family: 'Montserrat', sans-serif; text-transform: uppercase; letter-spacing: 0.5px;
     }
-    .mobile-nav a:hover { color: var(--cyan); }
+    .mobile-nav a:hover { color: var(--cyan2); }
 
     /* ── PAGE ── */
     main { padding: 32px 48px 64px; max-width: 1300px; margin: 0 auto; }
@@ -197,18 +197,22 @@
     }
     .brand-img-wrap {
       width: 220px; height: 110px; border-radius: 8px;
-      background: var(--white);
-      border: 1px solid rgba(255,255,255,0.1);
+      background: #ffffff;
+      border: 1px solid rgba(255,255,255,0.15);
       display: flex; align-items: center; justify-content: center;
       position: relative; overflow: hidden; flex-shrink: 0;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+    }
+    .brand-logo-img {
+      max-width: 160px; max-height: 65px; object-fit: contain;
     }
     .brand-placeholder {
       font-family: 'Montserrat', sans-serif;
-      font-size: 1.5rem; font-weight: 800;
-      color: var(--navy); letter-spacing: 1px;
+      font-size: 1.3rem; font-weight: 800;
+      color: #1c2033; letter-spacing: 0.5px;
       text-align: center; padding: 8px;
     }
-    .brand-placeholder small { display: block; font-size: 0.6rem; font-weight: 600; color: var(--muted); letter-spacing: 1px; margin-top: 2px; }
+    .brand-placeholder small { display: block; font-size: 0.6rem; font-weight: 600; color: #7a8fa6; letter-spacing: 1px; margin-top: 2px; }
     .rank-badge {
       position: absolute; top: 8px; left: 8px;
       width: 28px; height: 28px; border-radius: 6px;
@@ -477,12 +481,6 @@
     </button>
   </div>
 
-  <!-- NAV BOTTOM ROW -->
-  <div class="header-bottom">
-    <a href="lotterie.html">Lotterie</a>
-    <a href="bingo.html">Bingo</a>
-    <a href="sport.html">Sport</a>
-  </div>
 
   <!-- MOBILE NAV -->
   <div class="mobile-nav" id="mobileNav">
@@ -518,237 +516,294 @@
     </div>
 
     <!-- ROW 1 -->
-    <div class="tbl-row" data-cat="casino sport live senzadep">
-      <div class="td-brand">
-        <div class="brand-img-wrap">
-          <div class="rank-badge rank-1">#1</div>
-          <div class="brand-placeholder">StarVegas<small>Casino · Sport</small></div>
-        </div>
-      </div>
-      <div class="td-stars">
-        <div class="stars-col">
-          <div class="stars">
-            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span>
-          </div>
-          <span class="score-num">4.5 / 5</span>
-        </div>
-      </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-1">#1</div><img class="brand-logo-img" src="img/betflag.png" alt="BetFlag" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">BetFlag<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
       <div class="td-promo">
-        <div class="promo-text">Bonus benvenuto fino a €7.000 + 1.000 Free Spin</div>
-        <div class="promo-sub">100% sul primo deposito fino a €7.000. Valido per nuovi iscritti. Requisiti di puntata ×25.</div>
-        <div class="promo-tag">⚡ +1.000 Free Spin con SPID</div>
+        <div class="promo-text">€5.000 CIE / €3.000 SPID</div>
+        <div class="promo-sub">Bonus senza deposito con CIE fino a €5.000 oppure con SPID fino a €3.000. Offerta riservata ai nuovi iscritti.</div>
+        <div class="promo-tag">⚡ Senza Deposito</div>
       </div>
-      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+      <div class="td-cta"><a href="https://info.betflag.it/promozioni-e-bonus/bonus-senza-deposito/?btag=PV33_DD47457597EF45568B76A028FA1E6A47" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
     </div>
 
     <!-- ROW 2 -->
-    <div class="tbl-row" data-cat="casino sport live senzadep">
-      <div class="td-brand">
-        <div class="brand-img-wrap">
-          <div class="rank-badge rank-2">#2</div>
-          <div class="brand-placeholder">AdmiralBet<small>Casino · Sport</small></div>
-        </div>
-      </div>
-      <div class="td-stars">
-        <div class="stars-col">
-          <div class="stars">
-            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span>
-          </div>
-          <span class="score-num">4.4 / 5</span>
-        </div>
-      </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-2">#2</div><img class="brand-logo-img" src="img/888casino.png" alt="888 Casino" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">888 Casino<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
       <div class="td-promo">
-        <div class="promo-text">Bonus benvenuto fino a €7.000 + 1.000 Free Spin</div>
-        <div class="promo-sub">100% sul primo deposito fino a €7.000. Valido per nuovi iscritti. Requisiti di puntata ×25.</div>
-        <div class="promo-tag">⚡ +1.000 Free Spin con SPID</div>
+        <div class="promo-text">€1.000 + 50€ SPID</div>
+        <div class="promo-sub">Bonus benvenuto 100% fino a €1.000 sul primo deposito + €50 gratis con SPID per i nuovi iscritti.</div>
+        <div class="promo-tag">⚡ €50 gratis con SPID</div>
       </div>
-      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+      <div class="td-cta"><a href="https://www.888casino.it/offerta-speciale/spid/" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
     </div>
 
     <!-- ROW 3 -->
-    <div class="tbl-row" data-cat="casino sport live senzadep">
-      <div class="td-brand">
-        <div class="brand-img-wrap">
-          <div class="rank-badge rank-3">#3</div>
-          <div class="brand-placeholder">Goldbet<small>Sport · Casino</small></div>
-        </div>
-      </div>
-      <div class="td-stars">
-        <div class="stars-col">
-          <div class="stars">
-            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span>
-          </div>
-          <span class="score-num">4.2 / 5</span>
-        </div>
-      </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-3">#3</div><img class="brand-logo-img" src="img/starcasino.png" alt="StarCasinò" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">StarCasinò<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
       <div class="td-promo">
-        <div class="promo-text">Bonus benvenuto fino a €2.500 + 500 Free Spin</div>
-        <div class="promo-sub">100% sul primo deposito fino a €2.500. Requisiti di puntata ×30.</div>
+        <div class="promo-text">€2.000 cashback + 100€ + 50 FS</div>
+        <div class="promo-sub">Cashback fino a €2.000 + €100 bonus + 50 Free Spin sul primo deposito per i nuovi giocatori.</div>
       </div>
-      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+      <div class="td-cta"><a href="https://offerte.starcasino.it/bonus-benvenuto-casino" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
     </div>
 
     <!-- ROW 4 -->
-    <div class="tbl-row" data-cat="casino sport live">
-      <div class="td-brand">
-        <div class="brand-img-wrap">
-          <div class="rank-badge rank-n">#4</div>
-          <div class="brand-placeholder">Lottomatica<small>Casino · Sport</small></div>
-        </div>
-      </div>
-      <div class="td-stars">
-        <div class="stars-col">
-          <div class="stars">
-            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span>
-          </div>
-          <span class="score-num">4.0 / 5</span>
-        </div>
-      </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#4</div><img class="brand-logo-img" src="img/betsons.png" alt="Betsson" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Betsson<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
       <div class="td-promo">
-        <div class="promo-text">Bonus benvenuto fino a €2.000 + 200 Free Spin</div>
-        <div class="promo-sub">100% sul primo deposito fino a €2.000. Requisiti di puntata ×30.</div>
+        <div class="promo-text">€1.000 cashback + €100</div>
+        <div class="promo-sub">Cashback fino a €1.000 + €100 bonus benvenuto sul primo deposito per i nuovi iscritti.</div>
       </div>
-      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+      <div class="td-cta"><a href="https://offerte.betsson.it/it/bonus-benvenuto-casino-lp?btag=ErYMh0HHitjJbiWPqFPZb2Nd7ZgqdRLk&utm_medium=Affiliate&utm_source=10085860&type=4&affiliato=_BGA" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
     </div>
 
     <!-- ROW 5 -->
-    <div class="tbl-row" data-cat="sport live">
-      <div class="td-brand">
-        <div class="brand-img-wrap">
-          <div class="rank-badge rank-n">#5</div>
-          <div class="brand-placeholder">SNAI<small>Sport · Casino</small></div>
-        </div>
-      </div>
-      <div class="td-stars">
-        <div class="stars-col">
-          <div class="stars">
-            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span>
-          </div>
-          <span class="score-num">3.9 / 5</span>
-        </div>
-      </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#5</div><img class="brand-logo-img" src="img/snai.png" alt="SNAI" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">SNAI<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
       <div class="td-promo">
-        <div class="promo-text">Bonus benvenuto fino a €1.500 + 50 Free Spin</div>
-        <div class="promo-sub">100% fino a €1.500 + 50 FS sul primo deposito. Requisiti ×28.</div>
+        <div class="promo-text">€1.000 subito + fino €2.000 ricarica</div>
+        <div class="promo-sub">€1.000 bonus benvenuto immediato + ulteriori bonus sulle ricariche fino a €2.000 totali.</div>
       </div>
-      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+      <div class="td-cta"><a href="https://onlinepartner.snai.it/apigw/api/v1/campaign/host/partner-snai.flutterseatech.it/track?data=ZXNzZWxsZXxDMDAwMDAyMDV8MXw0Nnx8&checksum=4a9014ff6ca7cbf41af2018945032f692396829b&redirect=direct-link-url" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
     </div>
 
     <!-- ROW 6 -->
-    <div class="tbl-row" data-cat="casino live senzadep">
-      <div class="td-brand">
-        <div class="brand-img-wrap">
-          <div class="rank-badge rank-n">#6</div>
-          <div class="brand-placeholder">888 Casino<small>Casino · Sport</small></div>
-        </div>
-      </div>
-      <div class="td-stars">
-        <div class="stars-col">
-          <div class="stars">
-            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span>
-          </div>
-          <span class="score-num">3.9 / 5</span>
-        </div>
-      </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#6</div><img class="brand-logo-img" src="img/starvegas.png" alt="StarVegas" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">StarVegas<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
       <div class="td-promo">
-        <div class="promo-text">Bonus benvenuto fino a €1.000 + €50 gratis con SPID</div>
-        <div class="promo-sub">100% fino a €1.000 + €50 senza deposito con SPID. Requisiti ×30.</div>
-        <div class="promo-tag">⚡ €50 gratis con SPID</div>
+        <div class="promo-text">€7.000 + 1.000 FS</div>
+        <div class="promo-sub">Bonus benvenuto 100% fino a €7.000 + 1.000 Free Spin sul primo deposito per i nuovi iscritti.</div>
       </div>
-      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+      <div class="td-cta"><a href="https://www.starvegas.it/landing/bonus-slot-benvenuto?hide=true&pid=000065bb0000004000000000&cid=67c0ae545e39ea000128b1bd" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
     </div>
 
     <!-- ROW 7 -->
-    <div class="tbl-row" data-cat="sport casino live senzadep">
-      <div class="td-brand">
-        <div class="brand-img-wrap">
-          <div class="rank-badge rank-n">#7</div>
-          <div class="brand-placeholder">William Hill<small>Sport · Casino</small></div>
-        </div>
-      </div>
-      <div class="td-stars">
-        <div class="stars-col">
-          <div class="stars">
-            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span>
-          </div>
-          <span class="score-num">3.8 / 5</span>
-        </div>
-      </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#7</div><img class="brand-logo-img" src="img/sportbet.png" alt="Sportbet" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Sportbet<small>Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span></div><span class="score-num">3.5 / 5</span></div></div>
       <div class="td-promo">
-        <div class="promo-text">Bonus fino a €1.000 + 50 Free Spin + €50 con SPID</div>
-        <div class="promo-sub">100% fino a €1.000 + 50 FS + €50 gratis con SPID. Requisiti ×30.</div>
-        <div class="promo-tag">⚡ €50 con SPID</div>
+        <div class="promo-text">40 FS + 100% deposito</div>
+        <div class="promo-sub">40 Free Spin senza deposito + bonus 100% sul primo deposito per i nuovi giocatori.</div>
       </div>
-      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+      <div class="td-cta"><a href="https://www.sportbet.it/signup?codAffiliato=SPWEB20&affiliato=SPWEB20" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
     </div>
 
     <!-- ROW 8 -->
-    <div class="tbl-row" data-cat="sport senzadep">
-      <div class="td-brand">
-        <div class="brand-img-wrap">
-          <div class="rank-badge rank-n">#8</div>
-          <div class="brand-placeholder">BetFlag<small>Sport</small></div>
-        </div>
-      </div>
-      <div class="td-stars">
-        <div class="stars-col">
-          <div class="stars">
-            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span>
-          </div>
-          <span class="score-num">3.6 / 5</span>
-        </div>
-      </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#8</div><img class="brand-logo-img" src="img/lottomatica.png" alt="Lottomatica" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Lottomatica<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
       <div class="td-promo">
-        <div class="promo-text">Bonus fino a €1.000 + €10 gratis senza deposito</div>
-        <div class="promo-sub">200% fino a €1.000 sul primo deposito + €10 gratis. Requisiti ×20.</div>
+        <div class="promo-text">€5.000 Play + €50 Real Bonus</div>
+        <div class="promo-sub">€5.000 in Play Bonus + €50 in bonus reale sul primo deposito. Offerta esclusiva per i nuovi iscritti.</div>
       </div>
-      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+      <div class="td-cta"><a href="https://bonus.lottomatica.it/welcomebonus-casino-affltm/" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
     </div>
 
     <!-- ROW 9 -->
-    <div class="tbl-row" data-cat="poker casino">
-      <div class="td-brand">
-        <div class="brand-img-wrap">
-          <div class="rank-badge rank-n">#9</div>
-          <div class="brand-placeholder">PokerStars<small>Poker · Casino</small></div>
-        </div>
-      </div>
-      <div class="td-stars">
-        <div class="stars-col">
-          <div class="stars">
-            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span>
-          </div>
-          <span class="score-num">3.5 / 5</span>
-        </div>
-      </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#9</div><img class="brand-logo-img" src="img/eurobet.png" alt="Eurobet" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Eurobet<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span></div><span class="score-num">3.5 / 5</span></div></div>
       <div class="td-promo">
-        <div class="promo-text">Bonus fino a €600 + €50 ticket tornei</div>
-        <div class="promo-sub">100% fino a €600 sul primo deposito + €50 in ticket tornei poker. Requisiti ×20.</div>
+        <div class="promo-text">€1.000 casino + 5€ scommesse</div>
+        <div class="promo-sub">Bonus benvenuto fino a €1.000 per il casino + €5 bonus scommesse per i nuovi iscritti.</div>
       </div>
-      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+      <div class="td-cta"><a href="https://www.eurobet.it/it/landing/casino/welcome-bonus-casino-new/?&&amc_cid=af_casino_wb_new_5000&maagid=4095&partid=KKQtDUe5XFWfF5B1VgR7PGNd7ZgqdRLk" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
     </div>
 
     <!-- ROW 10 -->
-    <div class="tbl-row" data-cat="casino slot senzadep">
-      <div class="td-brand">
-        <div class="brand-img-wrap">
-          <div class="rank-badge rank-n">#10</div>
-          <div class="brand-placeholder">Betsson<small>Casino · Slot</small></div>
-        </div>
-      </div>
-      <div class="td-stars">
-        <div class="stars-col">
-          <div class="stars">
-            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span>
-          </div>
-          <span class="score-num">3.4 / 5</span>
-        </div>
-      </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#10</div><img class="brand-logo-img" src="img/sisal.png" alt="Sisal" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Sisal<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
       <div class="td-promo">
-        <div class="promo-text">Bonus fino a €500 + 100 Free Spin</div>
-        <div class="promo-sub">100% fino a €500 + 100 FS sul primo deposito. Requisiti ×35.</div>
+        <div class="promo-text">50% dep. fino €100 + €5.000 Salva Bottino</div>
+        <div class="promo-sub">Bonus 50% sul deposito fino a €100 + promozione Salva Bottino fino a €5.000 per i nuovi giocatori.</div>
       </div>
-      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+      <div class="td-cta"><a href="https://landing-sisalpartner.sisal.it/bonus-online?mppartner=34363526313132303926313033333526443430343535363633384243353139353445424431344541454645393043463626302643504153&omtrcid=10399113_CPAV" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 11 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#11</div><img class="brand-logo-img" src="img/goldbet.png" alt="Goldbet Casino" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Goldbet Casino<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">100% Play Bonus fino €5.000</div>
+        <div class="promo-sub">Bonus benvenuto 100% in Play Bonus fino a €5.000 sul primo deposito per i nuovi iscritti.</div>
+      </div>
+      <div class="td-cta"><a href="https://www.goldbet.it/area-personale/cookie?url=https:%2F%2Fgoldbet.it%2Fbonus%2Fbonus-di-benvenuto%2Fbonus-benvenuto-casino&btag=654484_f421c07c94bc43d18af5a92407317095" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 12 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#12</div><img class="brand-logo-img" src="img/goldbet.png" alt="Goldbet Sport" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Goldbet Sport<small>Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span></div><span class="score-num">3.5 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">Fino €2.000 bonus scommesse</div>
+        <div class="promo-sub">Bonus benvenuto scommesse sportive fino a €2.000 per i nuovi iscritti alla piattaforma Goldbet.</div>
+      </div>
+      <div class="td-cta"><a href="https://www.goldbet.it/area-personale/cookie?url=https://bonus.goldbet.it/welcomebonussportscommessegb/&btag=654482_858a1fd19be640d2af1e782be275c44d" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 13 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#13</div><img class="brand-logo-img" src="img/pokerstars.png" alt="PokerStars" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">PokerStars<small>Poker · Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">300% fino a €300</div>
+        <div class="promo-sub">Bonus benvenuto casino 300% sul primo deposito fino a €300 per i nuovi giocatori PokerStars.</div>
+      </div>
+      <div class="td-cta"><a href="https://landing-partner.pokerstars.it/CASAFF-300?codicePromozione=CASINOAFF-300" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 14 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#14</div><img class="brand-logo-img" src="img/betfair.png" alt="BetFair" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">BetFair<small>Sport · Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span></div><span class="score-num">3.5 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">50€ Fun Bonus scommettendo 10€</div>
+        <div class="promo-sub">Ricevi €50 in Fun Bonus semplicemente scommettendo €10 sul tuo primo deposito su BetFair.</div>
+      </div>
+      <div class="td-cta"><a href="https://promotions.betfair.it/prs/bf-it-casino-CASIT7?utm_medium=Partnerships&utm_source=18070&utm_campaign=127032&utm_content=5876694&utm_ad=369307&clkID=44842_4e72ccbea71e40df8ba9b8a6eac4201c&rfr=44842&ttp=111&pid=3331767&bid=10991" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 15 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#15</div><img class="brand-logo-img" src="img/planetwin.png" alt="PlanetWin365 Casino" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">PlanetWin365<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">100% primo deposito fino €5.000</div>
+        <div class="promo-sub">Bonus casino 100% sul primo deposito fino a €5.000 per tutti i nuovi iscritti PlanetWin365.</div>
+      </div>
+      <div class="td-cta"><a href="https://promos.planetwin365.it/casino-affiliate/" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 16 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#16</div><img class="brand-logo-img" src="img/planetwin.png" alt="PlanetWin365 Sport" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">PlanetWin Sport<small>Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span></div><span class="score-num">3.5 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">Bonus benvenuto fino €2.050</div>
+        <div class="promo-sub">Bonus scommesse sportive di benvenuto fino a €2.050 per i nuovi iscritti alla sezione sport.</div>
+      </div>
+      <div class="td-cta"><a href="https://promos.planetwin365.it/planetwin/" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 17 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#17</div><img class="brand-logo-img" src="img/netbet.png" alt="NetBet" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">NetBet<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span></div><span class="score-num">3.5 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">€10 + 200 giri + €1.000 deposito</div>
+        <div class="promo-sub">€10 senza deposito + 200 giri gratuiti + 100% bonus fino a €1.000 sul primo deposito.</div>
+        <div class="promo-tag">⚡ €10 Senza Deposito</div>
+      </div>
+      <div class="td-cta"><a href="https://www.netbet.it/signup?bid2land=20467&idaffiliation=351782&source=comparatorebonus&utm_campaign=351782&utm_medium=affiliate&utm_source=livepartners&zid2land=143470" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 18 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#18</div><img class="brand-logo-img" src="img/netwin.png" alt="Netwin" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Netwin<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span><span class="star empty">★</span></div><span class="score-num">3.0 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">€250 subito + €500 deposito</div>
+        <div class="promo-sub">€250 bonus immediato alla registrazione + 100% sul primo deposito fino a €500 per i nuovi iscritti.</div>
+      </div>
+      <div class="td-cta"><a href="https://bonus.netwin.it/welcome-bonus-casino/?btag=6ga5258cidpidvar1var2var3var4var5affid3101tid616" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 19 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#19</div><img class="brand-logo-img" src="img/bwin.png" alt="Bwin" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Bwin<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">€100 + €3.000 + 200 FS</div>
+        <div class="promo-sub">€100 bonus immediato + bonus deposito fino a €3.000 + 200 Free Spin per i nuovi iscritti Bwin.</div>
+      </div>
+      <div class="td-cta"><a href="https://www.bwin.it/it/engage/lan/casino/lp/big-casino/casino?sb=1&wm=5514013" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 20 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#20</div><img class="brand-logo-img" src="img/giocodigitale.png" alt="GiocoDigitale" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">GiocoDigitale<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span></div><span class="score-num">3.5 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">€100 + €3.000 + 200 FS + 5€ Crazy Time</div>
+        <div class="promo-sub">€100 bonus + deposito fino a €3.000 + 200 Free Spin + €5 su Crazy Time per i nuovi giocatori.</div>
+      </div>
+      <div class="td-cta"><a href="https://www.giocodigitale.it" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 21 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#21</div><img class="brand-logo-img" src="img/leovegas.png" alt="LeoVegas" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">LeoVegas<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">100 FS + €1.500 + 200 FS</div>
+        <div class="promo-sub">100 Free Spin senza deposito + bonus fino a €1.500 + ulteriori 200 Free Spin sul primo deposito.</div>
+        <div class="promo-tag">⚡ 100 FS Senza Deposito</div>
+      </div>
+      <div class="td-cta"><a href="https://www.leovegas.it/it-it/megaways?btag=661596_39288120aa4b41ed82269c82ab6e8851&pid=3640748&bid=17513" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 22 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#22</div><img class="brand-logo-img" src="img/vincitu.png" alt="Vincitù" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Vincitù<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span></div><span class="score-num">3.5 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">€500 reg. + €200 Real Bonus dep.</div>
+        <div class="promo-sub">€500 bonus alla registrazione + €200 in bonus reale sul primo deposito per i nuovi iscritti Vincitù.</div>
+      </div>
+      <div class="td-cta"><a href="https://www.vincitu.it/promo/?btag=a_701b_208c_&affid=100&siteid=701&adid=208&c=" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 23 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#23</div><img class="brand-logo-img" src="img/admiralbet.png" alt="AdmiralBet" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">AdmiralBet<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">€7.000 + 1.000 FS</div>
+        <div class="promo-sub">Bonus benvenuto 100% fino a €7.000 + 1.000 Free Spin sul primo deposito per i nuovi iscritti.</div>
+      </div>
+      <div class="td-cta"><a href="https://www.admiralbet.it/landing/bonus-benvenuto-slot-book-of-ra?hide=true&pid=671a54d5003a14a63a34937f&cid=67c0aaf85e39ea0001284e14" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 24 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#24</div><img class="brand-logo-img" src="img/williamhill.png" alt="William Hill" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">William Hill<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">€1.000 + 50 FS + 50€ SPID</div>
+        <div class="promo-sub">Bonus 100% fino a €1.000 + 50 Free Spin + €50 gratis con SPID per i nuovi iscritti William Hill.</div>
+        <div class="promo-tag">⚡ €50 con SPID</div>
+      </div>
+      <div class="td-cta"><a href="https://landing.williamhill.it/casino/welcome-2025?btag=a_211221b_834c_&utm_source=incomeaccess&utm_medium=affiliates&utm_campaign=834&utm_term=211221&utm_content=1744178&siteid=21122" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 25 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#25</div><img class="brand-logo-img" src="img/stanleybet.png" alt="StanleyBet" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">StanleyBet<small>Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span></div><span class="score-num">3.5 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">Fino a €1.100</div>
+        <div class="promo-sub">Bonus benvenuto scommesse fino a €1.100 sul primo deposito per i nuovi iscritti StanleyBet.</div>
+      </div>
+      <div class="td-cta"><a href="https://www.stanleybet.it/homepage?btag=a_140b_3c_" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 26 -->
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#26</div><img class="brand-logo-img" src="img/fastbet.png" alt="Fastbet" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Fastbet<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span></div><span class="score-num">3.5 / 5</span></div></div>
+      <div class="td-promo">
+        <div class="promo-text">100% fino €500 + €5 + 10% cashback</div>
+        <div class="promo-sub">Bonus 100% sul primo deposito fino a €500 + €5 gratis + 10% cashback settimanale per i nuovi iscritti.</div>
+      </div>
+      <div class="td-cta"><a href="https://www.fastbet.it/landingpage/bonusslot.html" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
     </div>
 
   </div><!-- /table-wrap -->
