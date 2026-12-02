@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BonusFlag.it – I Migliori Bonus Casino e Scommesse 2026</title>
+  <meta name="description" content="Confronta i migliori bonus casino online e scommesse in Italia. Tabella aggiornata con bonus benvenuto, voto utenti e promozioni esclusive. Piattaforme ADM certificate."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --navy:   #1c2033;
+      --navy2:  #161928;
+      --navy3:  #232840;
+      --cyan:   #00e5ff;
+      --cyan2:  #00b8d4;
+      --blue:   #4d9fff;
+      --white:  #ffffff;
+      --offwhite: #f4f7fb;
+      --text:   #1a2535;
+      --muted:  #6b7f99;
+      --border: #dde4ee;
+      --star:   #f5a623;
+      --green:  #00e5a0;
+      --r:      10px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--navy); color: var(--white); overflow-x: hidden; }
+
+    /* ── HEADER ── */
+    header {
+      background: #1c2033;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      position: sticky; top: 0; z-index: 100;
+    }
+    .header-top {
+      display: flex; align-items: center;
+      padding: 10px 48px;
+      gap: 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+
+    /* LOGO */
+    .logo-wrap { display: flex; align-items: center; gap: 0; flex-shrink: 0; }
+    .logo-svg {
+      width: 130px; height: 60px;
+    }
+
+    /* NAV ROW 1 */
+    .nav-top {
+      display: flex; align-items: center; gap: 0; flex: 1;
+    }
+    .nav-top a, .nav-top .drop-btn {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.8px;
+      text-transform: uppercase; color: rgba(255,255,255,0.75);
+      text-decoration: none; padding: 8px 14px;
+      transition: color .2s; white-space: nowrap;
+      background: none; border: none; cursor: pointer;
+      display: flex; align-items: center; gap: 5px;
+    }
+    .nav-top a:hover, .nav-top .drop-btn:hover { color: var(--cyan); }
+    .nav-top a.active { color: var(--white); }
+
+    /* DROPDOWN */
+    .drop-wrap { position: relative; }
+    .drop-menu {
+      display: none; position: absolute; top: 100%; left: 0;
+      background: #1e2128; border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--r); min-width: 200px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.4); z-index: 200;
+      padding: 6px 0;
+    }
+    .drop-wrap:hover .drop-menu { display: block; }
+    .drop-menu a {
+      display: block; padding: 9px 18px;
+      font-size: 0.8rem; font-weight: 500; color: rgba(255,255,255,0.55);
+      text-decoration: none; transition: background .15s, color .15s;
+      font-family: 'Inter', sans-serif; letter-spacing: 0; text-transform: none;
+    }
+    .drop-menu a:hover { background: rgba(255,255,255,0.05); color: var(--cyan); }
+    .chevron { font-size: 0.6rem; }
+
+    /* NAV ROW 2 */
+    .header-bottom { padding: 0 48px; display: flex; gap: 0; }
+    .header-bottom a {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.8px;
+      text-transform: uppercase; color: rgba(255,255,255,0.6);
+      text-decoration: none; padding: 10px 14px;
+      transition: color .2s; white-space: nowrap;
+    }
+    .header-bottom a:hover { color: var(--cyan); }
+
+    /* HAMBURGER */
+    .hamburger {
+      display: none; margin-left: auto; background: none; border: none; cursor: pointer;
+      flex-direction: column; gap: 5px; padding: 4px;
+    }
+    .hamburger span { display: block; width: 22px; height: 2px; background: rgba(255,255,255,0.6); border-radius: 2px; transition: all .3s; }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .mobile-nav {
+      display: none; flex-direction: column; background: #16191f;
+      border-top: 1px solid rgba(255,255,255,0.07); padding: 12px 24px;
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a {
+      color: rgba(255,255,255,0.55); text-decoration: none; font-size: 0.88rem; font-weight: 600;
+      padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.06);
+      font-family: 'Montserrat', sans-serif; text-transform: uppercase; letter-spacing: 0.5px;
+    }
+    .mobile-nav a:hover { color: var(--cyan); }
+
+    /* ── PAGE ── */
+    main { padding: 32px 48px 64px; max-width: 1300px; margin: 0 auto; }
+
+    /* ── PAGE TITLE ── */
+    .page-title {
+      margin-bottom: 24px;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    .page-title h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.5rem; font-weight: 800; color: var(--white);
+      letter-spacing: -0.3px;
+    }
+    .page-title h1 span { color: var(--cyan); }
+    .update-badge {
+      display: flex; align-items: center; gap: 7px;
+      background: rgba(0,200,224,0.1); border: 1px solid rgba(0,200,224,0.25);
+      padding: 6px 14px; border-radius: 50px;
+      font-size: 0.72rem; font-weight: 600; color: var(--cyan);
+    }
+    .live-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--cyan); animation: blink 1.4s infinite; }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:.3} }
+
+    /* ── FILTER BAR ── */
+    .filter-bar {
+      display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px;
+    }
+    .ftag {
+      font-size: 0.74rem; font-weight: 600; padding: 7px 16px; border-radius: 6px;
+      border: 1px solid rgba(255,255,255,0.12); color: rgba(255,255,255,0.5);
+      background: rgba(255,255,255,0.04); cursor: pointer;
+      font-family: 'Inter', sans-serif; transition: all .18s; letter-spacing: 0.3px;
+    }
+    .ftag:hover { border-color: var(--cyan); color: var(--cyan); }
+    .ftag.on { border-color: var(--cyan); color: var(--navy); background: var(--cyan); font-weight: 700; }
+
+    /* ── TABLE ── */
+    .table-wrap {
+      border-radius: var(--r); overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 0 40px rgba(0,229,255,0.06);
+    }
+
+    /* header row */
+    .tbl-head {
+      display: grid;
+      grid-template-columns: 280px 1fr 2fr 160px;
+      background: var(--navy3);
+      border-bottom: 2px solid rgba(0,229,255,0.2);
+      padding: 0 24px;
+    }
+    .th {
+      padding: 16px 12px;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+      color: rgba(255,255,255,0.9);
+      display: flex; align-items: center;
+    }
+    .th.c { justify-content: center; }
+
+    /* rows */
+    .tbl-row {
+      display: grid;
+      grid-template-columns: 280px 1fr 2fr 160px;
+      padding: 0 24px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.04);
+      transition: background .18s;
+      align-items: center;
+      min-height: 140px;
+    }
+    .tbl-row:last-child { border-bottom: none; }
+    .tbl-row:hover { background: rgba(0,229,255,0.08); }
+    .tbl-row:nth-child(even) { background: rgba(255,255,255,0.02); }
+    .tbl-row:nth-child(even):hover { background: rgba(0,229,255,0.08); }
+
+    /* BRAND CELL */
+    .td-brand {
+      padding: 16px 12px;
+      display: flex; align-items: center; gap: 0;
+      position: relative;
+    }
+    .brand-img-wrap {
+      width: 220px; height: 110px; border-radius: 8px;
+      background: var(--white);
+      border: 1px solid rgba(255,255,255,0.1);
+      display: flex; align-items: center; justify-content: center;
+      position: relative; overflow: hidden; flex-shrink: 0;
+    }
+    .brand-placeholder {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.5rem; font-weight: 800;
+      color: var(--navy); letter-spacing: 1px;
+      text-align: center; padding: 8px;
+    }
+    .brand-placeholder small { display: block; font-size: 0.6rem; font-weight: 600; color: var(--muted); letter-spacing: 1px; margin-top: 2px; }
+    .rank-badge {
+      position: absolute; top: 8px; left: 8px;
+      width: 28px; height: 28px; border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.72rem; font-weight: 800; color: var(--white);
+      z-index: 2;
+    }
+    .rank-1 { background: #d4a700; }
+    .rank-2 { background: #8a9db5; }
+    .rank-3 { background: #a0714a; }
+    .rank-n { background: rgba(0,0,0,0.5); }
+
+    /* STARS CELL */
+    .td-stars { padding: 16px 12px; display: flex; align-items: center; justify-content: center; }
+    .stars-col { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+    .stars { display: flex; gap: 3px; }
+    .star { font-size: 1.1rem; }
+    .star.full { color: var(--star); }
+    .star.half { color: var(--star); opacity: 0.5; }
+    .star.empty { color: rgba(255,255,255,0.15); }
+    .score-num { font-size: 0.75rem; font-weight: 600; color: rgba(255,255,255,0.5); }
+
+    /* PROMO CELL */
+    .td-promo { padding: 16px 20px; }
+    .promo-text {
+      font-size: 0.95rem; font-weight: 700; color: var(--white);
+      text-transform: uppercase; letter-spacing: 0.3px; line-height: 1.5;
+      text-decoration: underline; text-decoration-color: rgba(255,255,255,0.4);
+      text-underline-offset: 3px;
+    }
+    .promo-sub { font-size: 0.78rem; color: rgba(255,255,255,0.65); margin-top: 8px; line-height: 1.5; }
+    .promo-tag {
+      display: inline-flex; align-items: center; gap: 5px;
+      margin-top: 10px; padding: 4px 10px; border-radius: 5px;
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.5px;
+      background: rgba(0,200,224,0.12); border: 1px solid rgba(0,200,224,0.25); color: var(--cyan);
+    }
+
+    /* CTA CELL */
+    .td-cta { padding: 16px 12px; display: flex; align-items: center; justify-content: center; }
+    .cta-btn {
+      display: inline-block; padding: 12px 28px; border-radius: 7px;
+      background: var(--cyan); color: #0a1020;
+      font-family: 'Montserrat', sans-serif; font-size: 0.82rem; font-weight: 800;
+      text-decoration: none; letter-spacing: 0.5px; text-transform: uppercase;
+      transition: background .2s, transform .15s, box-shadow .2s;
+      white-space: nowrap; text-align: center;
+      box-shadow: 0 4px 20px rgba(0,229,255,0.35);
+    }
+    .cta-btn:hover { background: #33eeff; transform: translateY(-1px); box-shadow: 0 6px 28px rgba(0,229,255,0.5); }
+
+
+    /* ── DESCRIPTION BLOCKS ── */
+    .desc-section {
+      margin-top: 48px;
+      border-radius: var(--r);
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.07);
+      overflow: hidden;
+      position: relative;
+    }
+    .desc-section::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--cyan), var(--blue), transparent);
+    }
+    .desc-block {
+      padding: 36px 40px;
+    }
+    .desc-block-highlight {
+      background: rgba(0,200,224,0.05);
+      border-top: 1px solid rgba(0,200,224,0.15);
+    }
+    .desc-divider {
+      height: 1px; background: rgba(255,255,255,0.06); margin: 0 40px;
+    }
+    .desc-h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.3rem; font-weight: 800; color: var(--white);
+      letter-spacing: -0.3px; margin-bottom: 6px;
+    }
+    .desc-subtitle {
+      font-size: 0.85rem; color: var(--cyan); font-weight: 600;
+      margin-bottom: 20px; letter-spacing: 0.2px;
+    }
+    .desc-h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.05rem; font-weight: 700; color: var(--white);
+      margin-bottom: 14px; letter-spacing: -0.2px;
+    }
+    .desc-p {
+      font-size: 0.88rem; color: rgba(255,255,255,0.7);
+      line-height: 1.8; margin-bottom: 14px;
+    }
+    .desc-p:last-child { margin-bottom: 0; }
+    .desc-inset {
+      margin-top: 20px; padding: 20px 24px;
+      background: rgba(255,255,255,0.03);
+      border-left: 3px solid rgba(0,200,224,0.35);
+      border-radius: 0 8px 8px 0;
+    }
+    .desc-inset-label {
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--cyan); margin-bottom: 10px;
+    }
+    .desc-highlight-text {
+      font-size: 0.95rem; color: rgba(255,255,255,0.82);
+      line-height: 1.8; margin-bottom: 20px;
+    }
+    .desc-highlight-text strong { color: var(--cyan); }
+    .desc-pills {
+      display: flex; gap: 10px; flex-wrap: wrap;
+    }
+    .desc-pill {
+      font-size: 0.75rem; font-weight: 600; padding: 6px 14px; border-radius: 50px;
+      background: rgba(0,200,224,0.1); border: 1px solid rgba(0,200,224,0.25); color: var(--cyan);
+    }
+
+    /* ── SERVICES GRID ── */
+    .services-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+      margin-top: 24px;
+    }
+    .service-card {
+      background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 10px; padding: 22px 18px;
+      text-decoration: none; transition: border-color .2s, background .2s;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .service-card:hover {
+      border-color: rgba(0,200,224,0.35); background: rgba(0,200,224,0.05);
+    }
+    .service-icon {
+      width: 36px; height: 36px; color: var(--cyan);
+      margin-bottom: 4px;
+    }
+    .service-icon svg { width: 100%; height: 100%; }
+    .service-name {
+      font-family: 'Montserrat', sans-serif; font-size: 0.88rem; font-weight: 700;
+      color: var(--white); letter-spacing: -0.1px;
+    }
+    .service-desc { font-size: 0.78rem; color: rgba(255,255,255,0.4); line-height: 1.6; }
+    @media (max-width: 768px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 480px) { .services-grid { grid-template-columns: 1fr; } }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy2);
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding: 40px 48px 24px;
+    }
+    .footer-inner {
+      max-width: 1300px; margin: 0 auto;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 32px;
+      padding-bottom: 28px; border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .f-brand .f-logo {
+      display: flex; align-items: center; margin-bottom: 10px;
+    }
+    .f-desc { font-size: 0.78rem; color: rgba(255,255,255,0.35); line-height: 1.7; max-width: 260px; }
+    .f-col h6 { font-size: 0.65rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-bottom: 14px; }
+    .f-col ul { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+    .f-col a { font-size: 0.8rem; color: rgba(255,255,255,0.4); text-decoration: none; transition: color .2s; }
+    .f-col a:hover { color: var(--cyan); }
+    .footer-bottom {
+      max-width: 1300px; margin: 20px auto 0;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+    .footer-bottom p { font-size: 0.7rem; color: rgba(255,255,255,0.25); }
+    .adm-row { display: flex; gap: 6px; }
+    .adm-chip {
+      font-size: 0.62rem; font-weight: 700; padding: 3px 9px; border-radius: 5px;
+      border: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.3); letter-spacing: 0.5px;
+    }
+    .warning {
+      max-width: 1300px; margin: 16px auto 0;
+      font-size: 0.68rem; color: rgba(255,255,255,0.2); line-height: 1.6; text-align: center;
+      padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1100px) {
+      .tbl-head, .tbl-row { grid-template-columns: 220px 1fr 2fr 140px; }
+      .brand-img-wrap { width: 180px; }
+    }
+    @media (max-width: 900px) {
+      .header-top { padding: 10px 20px; }
+      .header-bottom { padding: 0 20px; display: none; }
+      .nav-top { display: none; }
+      .hamburger { display: flex; }
+      main { padding: 24px 20px 48px; }
+      .tbl-head { display: none; }
+      .tbl-row {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto auto;
+        min-height: unset; padding: 20px;
+        gap: 16px;
+      }
+      .td-brand { grid-column: 1 / -1; padding: 0; }
+      .brand-img-wrap { width: 100%; height: 100px; }
+      .td-stars { grid-column: 1; padding: 0; justify-content: flex-start; }
+      .td-cta { grid-column: 2; padding: 0; }
+      .td-promo { grid-column: 1 / -1; padding: 0; }
+      .desc-section { grid-template-columns: 1fr; gap: 20px; padding: 24px; }
+      footer { padding: 32px 20px 20px; }
+      .footer-inner { flex-direction: column; gap: 24px; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 480px) {
+      .tbl-row { grid-template-columns: 1fr; }
+      .td-stars, .td-cta { grid-column: 1; }
+      .cta-btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-top">
+    <!-- LOGO -->
+    <a href="index.html" class="logo-wrap" style="text-decoration:none;">
+      <svg class="logo-svg" viewBox="0 0 130 60" xmlns="http://www.w3.org/2000/svg">
+        <!-- Flag shape -->
+        <path d="M8 4 C8 4, 40 8, 40 30 C40 52, 8 56, 8 56 Z" fill="#1a4fa0"/>
+        <path d="M8 4 C8 4, 40 8, 40 30 C40 52, 8 56, 8 56 L8 4Z" fill="#1e5cb8"/>
+        <!-- Flagpole -->
+        <rect x="6" y="2" width="3" height="56" rx="1.5" fill="#0d3080"/>
+        <!-- Text: Bonus -->
+        <text x="46" y="28" font-family="Montserrat,sans-serif" font-weight="800" font-size="16" fill="#1a3a6e">Bonus</text>
+        <!-- Text: FLAG -->
+        <text x="46" y="46" font-family="Montserrat,sans-serif" font-weight="800" font-size="18" fill="#c8b400">FLAG</text>
+        <!-- Tagline -->
+        <text x="46" y="57" font-family="Inter,sans-serif" font-weight="500" font-size="7" fill="#8899bb" letter-spacing="1">THE BEST BONUS</text>
+      </svg>
+    </a>
+
+    <!-- NAV TOP -->
+    <nav class="nav-top">
+      <a href="index.html" class="active">Home</a>
+      <div class="drop-wrap">
+        <button class="drop-btn">Bonus Casino <span class="chevron">▾</span></button>
+        <div class="drop-menu">
+          <a href="bonus-benvenuto.html">Bonus Benvenuto</a>
+          <a href="bonus-senza-deposito.html">Senza Deposito</a>
+          <a href="bonus-ricarica.html">Bonus Ricarica</a>
+          <a href="free-spin.html">Free Spin</a>
+        </div>
+      </div>
+      <a href="giochi-di-carte.html">Giochi di Carte</a>
+      <a href="poker-online.html">Poker Online</a>
+      <div class="drop-wrap">
+        <button class="drop-btn">Slot For Fun <span class="chevron">▾</span></button>
+        <div class="drop-menu">
+          <a href="slot-gratis.html">Slot Gratis</a>
+          <a href="slot-nuove.html">Slot Nuove</a>
+          <a href="slot-classiche.html">Slot Classiche</a>
+        </div>
+      </div>
+      <a href="casino-live.html">Casino Live</a>
+      <a href="cavalli.html">Cavalli</a>
+    </nav>
+
+    <button class="hamburger" id="ham" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- NAV BOTTOM ROW -->
+  <div class="header-bottom">
+    <a href="lotterie.html">Lotterie</a>
+    <a href="bingo.html">Bingo</a>
+    <a href="sport.html">Sport</a>
+  </div>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="bonus-casino.html">Bonus Casino</a>
+    <a href="giochi-di-carte.html">Giochi di Carte</a>
+    <a href="poker-online.html">Poker Online</a>
+    <a href="slot-gratis.html">Slot For Fun</a>
+    <a href="casino-live.html">Casino Live</a>
+    <a href="cavalli.html">Cavalli</a>
+    <a href="lotterie.html">Lotterie</a>
+    <a href="bingo.html">Bingo</a>
+    <a href="sport.html">Sport</a>
+  </div>
+</header>
+
+<!-- MAIN -->
+<main>
+
+  <div class="page-title">
+    <h1>I Migliori <span>Bonus Casino</span> &amp; Scommesse 2026</h1>
+  </div>
+
+  <!-- TABLE -->
+  <div class="table-wrap" id="tabella">
+
+    <!-- HEAD -->
+    <div class="tbl-head">
+      <div class="th">Brand</div>
+      <div class="th c">Voto Utenti</div>
+      <div class="th">Promozione</div>
+      <div class="th c">Accedere</div>
+    </div>
+
+    <!-- ROW 1 -->
+    <div class="tbl-row" data-cat="casino sport live senzadep">
+      <div class="td-brand">
+        <div class="brand-img-wrap">
+          <div class="rank-badge rank-1">#1</div>
+          <div class="brand-placeholder">StarVegas<small>Casino · Sport</small></div>
+        </div>
+      </div>
+      <div class="td-stars">
+        <div class="stars-col">
+          <div class="stars">
+            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span>
+          </div>
+          <span class="score-num">4.5 / 5</span>
+        </div>
+      </div>
+      <div class="td-promo">
+        <div class="promo-text">Bonus benvenuto fino a €7.000 + 1.000 Free Spin</div>
+        <div class="promo-sub">100% sul primo deposito fino a €7.000. Valido per nuovi iscritti. Requisiti di puntata ×25.</div>
+        <div class="promo-tag">⚡ +1.000 Free Spin con SPID</div>
+      </div>
+      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="tbl-row" data-cat="casino sport live senzadep">
+      <div class="td-brand">
+        <div class="brand-img-wrap">
+          <div class="rank-badge rank-2">#2</div>
+          <div class="brand-placeholder">AdmiralBet<small>Casino · Sport</small></div>
+        </div>
+      </div>
+      <div class="td-stars">
+        <div class="stars-col">
+          <div class="stars">
+            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span>
+          </div>
+          <span class="score-num">4.4 / 5</span>
+        </div>
+      </div>
+      <div class="td-promo">
+        <div class="promo-text">Bonus benvenuto fino a €7.000 + 1.000 Free Spin</div>
+        <div class="promo-sub">100% sul primo deposito fino a €7.000. Valido per nuovi iscritti. Requisiti di puntata ×25.</div>
+        <div class="promo-tag">⚡ +1.000 Free Spin con SPID</div>
+      </div>
+      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 3 -->
+    <div class="tbl-row" data-cat="casino sport live senzadep">
+      <div class="td-brand">
+        <div class="brand-img-wrap">
+          <div class="rank-badge rank-3">#3</div>
+          <div class="brand-placeholder">Goldbet<small>Sport · Casino</small></div>
+        </div>
+      </div>
+      <div class="td-stars">
+        <div class="stars-col">
+          <div class="stars">
+            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span>
+          </div>
+          <span class="score-num">4.2 / 5</span>
+        </div>
+      </div>
+      <div class="td-promo">
+        <div class="promo-text">Bonus benvenuto fino a €2.500 + 500 Free Spin</div>
+        <div class="promo-sub">100% sul primo deposito fino a €2.500. Requisiti di puntata ×30.</div>
+      </div>
+      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 4 -->
+    <div class="tbl-row" data-cat="casino sport live">
+      <div class="td-brand">
+        <div class="brand-img-wrap">
+          <div class="rank-badge rank-n">#4</div>
+          <div class="brand-placeholder">Lottomatica<small>Casino · Sport</small></div>
+        </div>
+      </div>
+      <div class="td-stars">
+        <div class="stars-col">
+          <div class="stars">
+            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span>
+          </div>
+          <span class="score-num">4.0 / 5</span>
+        </div>
+      </div>
+      <div class="td-promo">
+        <div class="promo-text">Bonus benvenuto fino a €2.000 + 200 Free Spin</div>
+        <div class="promo-sub">100% sul primo deposito fino a €2.000. Requisiti di puntata ×30.</div>
+      </div>
+      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 5 -->
+    <div class="tbl-row" data-cat="sport live">
+      <div class="td-brand">
+        <div class="brand-img-wrap">
+          <div class="rank-badge rank-n">#5</div>
+          <div class="brand-placeholder">SNAI<small>Sport · Casino</small></div>
+        </div>
+      </div>
+      <div class="td-stars">
+        <div class="stars-col">
+          <div class="stars">
+            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span>
+          </div>
+          <span class="score-num">3.9 / 5</span>
+        </div>
+      </div>
+      <div class="td-promo">
+        <div class="promo-text">Bonus benvenuto fino a €1.500 + 50 Free Spin</div>
+        <div class="promo-sub">100% fino a €1.500 + 50 FS sul primo deposito. Requisiti ×28.</div>
+      </div>
+      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 6 -->
+    <div class="tbl-row" data-cat="casino live senzadep">
+      <div class="td-brand">
+        <div class="brand-img-wrap">
+          <div class="rank-badge rank-n">#6</div>
+          <div class="brand-placeholder">888 Casino<small>Casino · Sport</small></div>
+        </div>
+      </div>
+      <div class="td-stars">
+        <div class="stars-col">
+          <div class="stars">
+            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span>
+          </div>
+          <span class="score-num">3.9 / 5</span>
+        </div>
+      </div>
+      <div class="td-promo">
+        <div class="promo-text">Bonus benvenuto fino a €1.000 + €50 gratis con SPID</div>
+        <div class="promo-sub">100% fino a €1.000 + €50 senza deposito con SPID. Requisiti ×30.</div>
+        <div class="promo-tag">⚡ €50 gratis con SPID</div>
+      </div>
+      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 7 -->
+    <div class="tbl-row" data-cat="sport casino live senzadep">
+      <div class="td-brand">
+        <div class="brand-img-wrap">
+          <div class="rank-badge rank-n">#7</div>
+          <div class="brand-placeholder">William Hill<small>Sport · Casino</small></div>
+        </div>
+      </div>
+      <div class="td-stars">
+        <div class="stars-col">
+          <div class="stars">
+            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span>
+          </div>
+          <span class="score-num">3.8 / 5</span>
+        </div>
+      </div>
+      <div class="td-promo">
+        <div class="promo-text">Bonus fino a €1.000 + 50 Free Spin + €50 con SPID</div>
+        <div class="promo-sub">100% fino a €1.000 + 50 FS + €50 gratis con SPID. Requisiti ×30.</div>
+        <div class="promo-tag">⚡ €50 con SPID</div>
+      </div>
+      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 8 -->
+    <div class="tbl-row" data-cat="sport senzadep">
+      <div class="td-brand">
+        <div class="brand-img-wrap">
+          <div class="rank-badge rank-n">#8</div>
+          <div class="brand-placeholder">BetFlag<small>Sport</small></div>
+        </div>
+      </div>
+      <div class="td-stars">
+        <div class="stars-col">
+          <div class="stars">
+            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span>
+          </div>
+          <span class="score-num">3.6 / 5</span>
+        </div>
+      </div>
+      <div class="td-promo">
+        <div class="promo-text">Bonus fino a €1.000 + €10 gratis senza deposito</div>
+        <div class="promo-sub">200% fino a €1.000 sul primo deposito + €10 gratis. Requisiti ×20.</div>
+      </div>
+      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 9 -->
+    <div class="tbl-row" data-cat="poker casino">
+      <div class="td-brand">
+        <div class="brand-img-wrap">
+          <div class="rank-badge rank-n">#9</div>
+          <div class="brand-placeholder">PokerStars<small>Poker · Casino</small></div>
+        </div>
+      </div>
+      <div class="td-stars">
+        <div class="stars-col">
+          <div class="stars">
+            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span>
+          </div>
+          <span class="score-num">3.5 / 5</span>
+        </div>
+      </div>
+      <div class="td-promo">
+        <div class="promo-text">Bonus fino a €600 + €50 ticket tornei</div>
+        <div class="promo-sub">100% fino a €600 sul primo deposito + €50 in ticket tornei poker. Requisiti ×20.</div>
+      </div>
+      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+    </div>
+
+    <!-- ROW 10 -->
+    <div class="tbl-row" data-cat="casino slot senzadep">
+      <div class="td-brand">
+        <div class="brand-img-wrap">
+          <div class="rank-badge rank-n">#10</div>
+          <div class="brand-placeholder">Betsson<small>Casino · Slot</small></div>
+        </div>
+      </div>
+      <div class="td-stars">
+        <div class="stars-col">
+          <div class="stars">
+            <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span><span class="star empty">★</span>
+          </div>
+          <span class="score-num">3.4 / 5</span>
+        </div>
+      </div>
+      <div class="td-promo">
+        <div class="promo-text">Bonus fino a €500 + 100 Free Spin</div>
+        <div class="promo-sub">100% fino a €500 + 100 FS sul primo deposito. Requisiti ×35.</div>
+      </div>
+      <div class="td-cta"><a href="#" class="cta-btn">Sito Web</a></div>
+    </div>
+
+  </div><!-- /table-wrap -->
+
+  <!-- DESCRIPTION -->
+  <div class="desc-section">
+
+    <!-- BLOCK 1 -->
+    <div class="desc-block">
+      <h2 class="desc-h2">I migliori Bonus Casinò Online</h2>
+      <p class="desc-subtitle">Comparatore bonus di benvenuto con o senza deposito</p>
+      <p class="desc-p">La combinazione dei servizi con il nostro comparatore lo rende uno strumento essenziale per gli utenti, mettendo a confronto i bonus casino online e scommesse. L'utente può così in un unico portale cercare i bonus attualmente nel mercato, essere aggiornato dai dettagli promozionali dell'operatore, casinò nuovi legalizzati, siti internazionali, avvisi sui bonus e specifiche di analisi prodotti.</p>
+      <p class="desc-p">Su BonusFlag hai la possibilità di analizzare ogni singolo bonus, dal bonus senza deposito al bonus di benvenuto e constatare tutte le caratteristiche. A differenza dagli altri comparatori noi selezioniamo solo le offerte migliori, pubblicando termini e condizioni dei relativi bonus senza avere sorprese.</p>
+    </div>
+
+    <div class="desc-divider"></div>
+
+    <!-- BLOCK 2 -->
+    <div class="desc-block">
+      <h3 class="desc-h3">Comparatore bonus casino</h3>
+      <p class="desc-p">Il nostro comparatore bonus casino è stato progettato per confrontare le offerte migliori, proposte dai bookmakers con regolare licenza AAMS. Il confronto dei bonus è possibile utilizzarlo per qualsiasi ricerca inerente al settore. Gli utenti avranno la possibilità di visionare i bonus proposti. Per le funzioni di confronto bonus, hai la possibilità di selezionare la tipologia di servizio presente qui in basso.</p>
+    </div>
+
+    <div class="desc-divider"></div>
+
+    <!-- BLOCK 3 -->
+    <div class="desc-block">
+      <h3 class="desc-h3">Perché scegliere BonusFlag per scoprire i migliori bonus casino?</h3>
+      <p class="desc-p">I bonus scommesse online sono offerte proposte dai bookmaker, e sono davvero tanti. Utilizzando un comparatore di quote bonus si ha una visione più rapida delle condizioni offerte e dei requisiti per poter usufruirne e quali sono i criteri di conversione del bonus. Un quadro chiaro dei termini e condizioni, un confronto dei migliori bonus casinò con e senza deposito.</p>
+
+      <div class="desc-inset">
+        <div class="desc-inset-label">Comparatore bonus</div>
+        <p class="desc-p" style="margin-bottom:0;">Un confronto dei migliori bonus e siti scommesse, attualmente sul mercato online. In questa selezione, cerchiamo di capire le diverse tipologie di bonus scommesse, come sfruttare un bonus benvenuto casinò e come trovare le migliori offerte proposte dai Bookmaker. Per sfruttare al meglio i bonus è necessario osservare le quote minime di puntata e quali sono i termini per sbloccare il bonus, per poter convertirlo in vincita. Vediamo nel dettaglio i bonus senza deposito casinò.</p>
+      </div>
+    </div>
+
+    <div class="desc-divider"></div>
+
+    <!-- BLOCK 5 -->
+    <div class="desc-block">
+      <h3 class="desc-h3">Come confrontare le migliori offerte con il comparatore bonus casinò</h3>
+      <p class="desc-p">Confrontare i bonus casinò con il comparatore su BonusFlag.it è semplice, avendo a disposizione i migliori casinò online. Avrai a disposizione le informazioni necessarie per mostrare solo i migliori bonus casinò.</p>
+
+      <div class="desc-inset">
+        <div class="desc-inset-label">Cos'è un bonus casinò?</div>
+        <p class="desc-p">I bonus di benvenuto casinò sono promozioni che interessano i giocatori d'azzardo appassionati di casinò: bonus benvenuto su primo deposito, bonus di benvenuto senza deposito, ecc.</p>
+        <p class="desc-p">Oggi il mercato del gioco online offre una vasta gamma di promozioni ed offerte allettanti per i giocatori. Grazie al nostro sito di comparazione bonus casinò è possibile conoscere in anteprima le promo offerte dai migliori casinò online legali in Italia.</p>
+        <p class="desc-p" style="margin-bottom:0;">In sintesi, ottenere un bonus casinò consiste nel ricevere una percentuale sul deposito versato, fino ad una cifra massima imposta dal Casinò e/o una piccola somma di euro/bonus senza deposito previo invio dei documenti utili per aprire un nuovo conto gioco.</p>
+      </div>
+    </div>
+
+    <div class="desc-divider"></div>
+
+    <!-- BLOCK 7 — servizi -->
+    <div class="desc-block">
+      <h3 class="desc-h3">I nostri servizi di comparazione bonus</h3>
+      <div class="services-grid">
+        <a href="casino-online.html" class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M16 2v4M8 2v4M2 10h20"/><circle cx="12" cy="15" r="2"/></svg>
+          </div>
+          <div class="service-name">Casino Online</div>
+          <div class="service-desc">Confrontiamo le migliori offerte bonus casinò online</div>
+        </a>
+        <a href="sport.html" class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/><path d="M2 12h20"/></svg>
+          </div>
+          <div class="service-name">Scommesse Sportive</div>
+          <div class="service-desc">Confrontiamo i migliori bonus scommesse sportive online e tutte le tipologie associate</div>
+        </a>
+        <a href="lotterie.html" class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <div class="service-name">Lotterie</div>
+          <div class="service-desc">Compariamo le promozioni attive su Lotterie online</div>
+        </a>
+        <a href="poker-online.html" class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="20" rx="2"/><path d="M8 4V2M6 10h6M6 14h4"/><rect x="8" y="8" width="14" height="14" rx="2"/></svg>
+          </div>
+          <div class="service-name">Poker Online</div>
+          <div class="service-desc">Le migliori offerte ed informazioni poker online a confronto</div>
+        </a>
+        <a href="bingo.html" class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+          </div>
+          <div class="service-name">Bingo</div>
+          <div class="service-desc">Consulta le migliori offerte Bingo online</div>
+        </a>
+        <a href="slot-online.html" class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M8 3v18M16 3v18M2 12h20"/><circle cx="12" cy="7.5" r="1.5"/><circle cx="12" cy="16.5" r="1.5"/></svg>
+          </div>
+          <div class="service-name">Slot Online</div>
+          <div class="service-desc">Compara le migliori offerte di slot online e giochi di carte</div>
+        </a>
+      </div>
+    </div>
+
+    <div class="desc-divider"></div>
+
+    <!-- BLOCK 6 — final -->
+    <div class="desc-block desc-block-highlight">
+      <p class="desc-highlight-text">BonusFlag è il comparatore di bonus casino specializzato nel confronto delle offerte casinò e sport, semplice da consultare. Un punto di riferimento unico a tua disposizione ogni giorno, per supportarti nella scelta delle offerte più convenienti. Ti aiutiamo attraverso bonus sempre aggiornati, guide, notizie e opinioni. Ti offriamo un servizio sempre <strong>gratuito e sicuro al 100%</strong>.</p>
+      <div class="desc-pills">
+        <span class="desc-pill">✓ Sempre gratuito</span>
+        <span class="desc-pill">✓ Aggiornato ogni giorno</span>
+        <span class="desc-pill">✓ Solo operatori ADM</span>
+        <span class="desc-pill">✓ Termini e condizioni chiari</span>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="f-brand">
+      <div class="f-logo">
+        <svg width="100" height="46" viewBox="0 0 130 60" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 4 C8 4, 40 8, 40 30 C40 52, 8 56, 8 56 Z" fill="#1a4fa0"/>
+          <rect x="6" y="2" width="3" height="56" rx="1.5" fill="#0d3080"/>
+          <text x="46" y="28" font-family="Montserrat,sans-serif" font-weight="800" font-size="16" fill="#ffffff">Bonus</text>
+          <text x="46" y="46" font-family="Montserrat,sans-serif" font-weight="800" font-size="18" fill="#c8b400">FLAG</text>
+          <text x="46" y="57" font-family="Inter,sans-serif" font-weight="500" font-size="7" fill="#8899bb" letter-spacing="1">THE BEST BONUS</text>
+        </svg>
+      </div>
+      <p class="f-desc">Confronto indipendente dei migliori bonus casino e scommesse in Italia. Piattaforme ADM certificate.</p>
+    </div>
+    <div class="f-col">
+      <h6>Sezioni</h6>
+      <ul>
+        <li><a href="bonus-casino.html">Bonus Casino</a></li>
+        <li><a href="poker-online.html">Poker Online</a></li>
+        <li><a href="casino-live.html">Casino Live</a></li>
+        <li><a href="sport.html">Scommesse Sport</a></li>
+        <li><a href="slot-gratis.html">Slot For Fun</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h6>Legale</h6>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookie.html">Cookie Policy</a></li>
+        <li><a href="termini.html">Termini d'Uso</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 BonusFlag.it — Il gioco è vietato ai minori di 18 anni.</p>
+    <div class="adm-row">
+      <span class="adm-chip">ADM</span>
+      <span class="adm-chip">18+</span>
+      <span class="adm-chip">Gioco Responsabile</span>
+    </div>
+  </div>
+  <p class="warning">Il gioco è vietato ai minori di 18 anni e può causare dipendenza patologica. Per assistenza chiama il Numero Verde gratuito <strong>800 558 822</strong>. BonusFlag.it fornisce esclusivamente confronti informativi tra operatori autorizzati ADM e non gestisce gioco d'azzardo diretto.</p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('ham').classList.toggle('open');
+    document.getElementById('mobileNav').classList.toggle('open');
+  }
+
+  function doFilter(cat, btn) {
+    document.querySelectorAll('.ftag').forEach(function(b){ b.classList.remove('on'); });
+    btn.classList.add('on');
+    var rows = document.querySelectorAll('.tbl-row');
+    var n = 0;
+    rows.forEach(function(r){
+      var cats = (r.dataset.cat || '').split(' ');
+      var show = cat === 'all' || cats.indexOf(cat) > -1;
+      r.style.display = show ? '' : 'none';
+      if (show) {
+        n++;
+        var badge = r.querySelector('.rank-badge');
+        if (badge) {
+          badge.textContent = '#' + n;
+          badge.className = 'rank-badge ' + (n===1?'rank-1':n===2?'rank-2':n===3?'rank-3':'rank-n');
+        }
+      }
+    });
+  }
+</script>
+</body>
+</html>
