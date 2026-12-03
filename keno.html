@@ -78,7 +78,7 @@
     .keno-cell{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border-radius:6px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);font-size:0.78rem;font-weight:700;color:rgba(255,255,255,0.55);cursor:pointer;transition:all .15s;user-select:none;}
     .keno-cell:hover{background:rgba(0,229,255,0.12);border-color:rgba(0,229,255,0.3);color:#fff;}
     .keno-cell.selected{background:rgba(0,229,255,0.2);border-color:var(--cyan);color:var(--cyan);}
-    .keno-cell.drawn{background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.2);color:rgba(255,255,255,0.7);}
+    .keno-cell.drawn{background:rgba(245,166,35,0.18);border-color:rgba(245,166,35,0.5);color:rgba(245,166,35,0.95);}
     .keno-cell.hit{background:rgba(0,229,160,0.25);border-color:var(--green);color:var(--green);transform:scale(1.08);}
     .keno-cell.miss{background:rgba(255,80,80,0.1);border-color:rgba(255,80,80,0.3);color:rgba(255,80,80,0.6);}
     .keno-cell.disabled{cursor:default;}
@@ -820,6 +820,7 @@ function estraiNumeri() {
   }
   box.style.display = 'block';
   document.getElementById('btn-estrai').disabled = true;
+  document.getElementById('keno-hint').textContent = '20 numeri estratti (arancione) · ' + catches + ' tuoi centrati (verde) · ' + (spots - catches) + ' tuoi mancati (rosso)';
 }
 
 function resetGame() {
