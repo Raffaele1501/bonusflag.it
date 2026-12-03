@@ -1,0 +1,203 @@
+<svg viewBox="0 0 900 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="felt" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#1e7030"/>
+      <stop offset="60%" stop-color="#155525"/>
+      <stop offset="100%" stop-color="#0a3a18"/>
+    </radialGradient>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#181828"/>
+      <stop offset="100%" stop-color="#0a0a14"/>
+    </radialGradient>
+    <pattern id="fp" x="0" y="0" width="5" height="5" patternUnits="userSpaceOnUse">
+      <rect width="5" height="5" fill="transparent"/>
+      <circle cx="2.5" cy="2.5" r="0.7" fill="rgba(0,0,0,0.09)"/>
+    </pattern>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="22" flood-color="rgba(0,0,0,0.65)"/>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="goldTxt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f0d868"/>
+      <stop offset="100%" stop-color="#a07800"/>
+    </linearGradient>
+    <linearGradient id="cardFace" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8f4e8"/>
+      <stop offset="100%" stop-color="#e0d8c0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="500" fill="url(#bg)" rx="14"/>
+
+  <!-- Table drop shadow -->
+  <ellipse cx="453" cy="270" rx="403" ry="213" fill="rgba(0,0,0,0.55)" filter="url(#sh)"/>
+
+  <!-- Main felt -->
+  <ellipse cx="450" cy="265" rx="400" ry="210" fill="url(#felt)"/>
+  <!-- Felt texture -->
+  <ellipse cx="450" cy="265" rx="400" ry="210" fill="url(#fp)" opacity="0.6"/>
+
+  <!-- Outer gold rail -->
+  <ellipse cx="450" cy="265" rx="400" ry="210" fill="none" stroke="#c8a000" stroke-width="6"/>
+  <!-- Rail highlight -->
+  <ellipse cx="450" cy="265" rx="400" ry="210" fill="none" stroke="rgba(255,235,100,0.3)" stroke-width="2"/>
+  <!-- Inner gold line -->
+  <ellipse cx="450" cy="265" rx="386" ry="196" fill="none" stroke="rgba(200,160,0,0.35)" stroke-width="1.5"/>
+
+  <!-- ════ SECTION DIVIDERS ════ -->
+  <!-- 8 dividers between 9 player zones: angles 213.1° 229.4° 245.6° 261.9° 278.1° 294.4° 310.6° 326.9° -->
+  <g stroke="rgba(200,160,0,0.28)" stroke-width="1.2">
+    <!-- div 1-2: 213.1° -->
+    <line x1="115" y1="150" x2="249" y2="196"/>
+    <!-- div 2-3: 229.4° -->
+    <line x1="189" y1="106" x2="293" y2="170"/>
+    <!-- div 3-4: 245.6° -->
+    <line x1="285" y1="74"  x2="351" y2="150"/>
+    <!-- div 4-5: 261.9° -->
+    <line x1="394" y1="57"  x2="416" y2="140"/>
+    <!-- div 5-6: 278.1° -->
+    <line x1="506" y1="57"  x2="484" y2="140"/>
+    <!-- div 6-7: 294.4° -->
+    <line x1="615" y1="74"  x2="549" y2="150"/>
+    <!-- div 7-8: 310.6° -->
+    <line x1="711" y1="106" x2="607" y2="170"/>
+    <!-- div 8-9: 326.9° -->
+    <line x1="785" y1="150" x2="651" y2="196"/>
+  </g>
+
+  <!-- Center horizontal dividing line -->
+  <line x1="90" y1="263" x2="810" y2="263" stroke="rgba(200,160,0,0.22)" stroke-width="1.2"/>
+
+  <!-- ════ BETTING ZONE ════ -->
+
+  <!-- PUNTO box -->
+  <rect x="172" y="283" width="178" height="82" rx="7" fill="rgba(0,0,0,0.42)" stroke="#c8a000" stroke-width="1.8"/>
+  <text x="261" y="315" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="23" font-weight="bold" fill="url(#goldTxt)" letter-spacing="2">PUNTO</text>
+  <text x="261" y="350" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" fill="rgba(255,255,255,0.38)" letter-spacing="2.5">GIOCATORE</text>
+
+  <!-- EGALITÉ box -->
+  <rect x="366" y="295" width="168" height="58" rx="7" fill="rgba(0,0,0,0.42)" stroke="rgba(110,200,80,0.6)" stroke-width="1.6"/>
+  <text x="450" y="319" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#85cc55" letter-spacing="1.5">EGALITÉ</text>
+  <text x="450" y="343" text-anchor="middle" font-family="Georgia,serif" font-size="20" font-weight="bold" fill="#85cc55">9 : 1</text>
+
+  <!-- BANCO box -->
+  <rect x="550" y="283" width="178" height="82" rx="7" fill="rgba(0,0,0,0.42)" stroke="#c8a000" stroke-width="1.8"/>
+  <text x="639" y="315" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="23" font-weight="bold" fill="url(#goldTxt)" letter-spacing="2">BANCO</text>
+  <text x="639" y="350" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" fill="rgba(255,255,255,0.38)" letter-spacing="2.5">BANCHIERE</text>
+
+  <!-- ════ DEALT CARDS ════ -->
+  <!-- PUNTO cards -->
+  <g opacity="0.85">
+    <rect x="222" y="390" width="44" height="60" rx="5" fill="url(#cardFace)" stroke="rgba(0,0,0,0.3)" stroke-width="1"/>
+    <rect x="273" y="390" width="44" height="60" rx="5" fill="url(#cardFace)" stroke="rgba(0,0,0,0.3)" stroke-width="1"/>
+    <text x="231" y="406" font-family="Georgia,serif" font-size="10" fill="#c00030" font-weight="bold">A</text>
+    <text x="282" y="406" font-family="Georgia,serif" font-size="10" fill="#111" font-weight="bold">K</text>
+    <text x="231" y="444" font-family="Georgia,serif" font-size="10" fill="#c00030" font-weight="bold" transform="rotate(180 253 430)">A</text>
+    <text x="282" y="444" font-family="Georgia,serif" font-size="10" fill="#111" font-weight="bold" transform="rotate(180 304 430)">K</text>
+  </g>
+  <text x="265" y="468" text-anchor="middle" font-family="Georgia,serif" font-size="8.5" fill="rgba(255,255,255,0.28)" letter-spacing="1.5">CARTE PUNTO</text>
+
+  <!-- BANCO cards -->
+  <g opacity="0.85">
+    <rect x="583" y="390" width="44" height="60" rx="5" fill="url(#cardFace)" stroke="rgba(0,0,0,0.3)" stroke-width="1"/>
+    <rect x="634" y="390" width="44" height="60" rx="5" fill="url(#cardFace)" stroke="rgba(0,0,0,0.3)" stroke-width="1"/>
+    <text x="592" y="406" font-family="Georgia,serif" font-size="10" fill="#111" font-weight="bold">9</text>
+    <text x="643" y="406" font-family="Georgia,serif" font-size="10" fill="#c00030" font-weight="bold">7</text>
+    <text x="592" y="444" font-family="Georgia,serif" font-size="10" fill="#111" font-weight="bold" transform="rotate(180 614 430)">9</text>
+    <text x="643" y="444" font-family="Georgia,serif" font-size="10" fill="#c00030" font-weight="bold" transform="rotate(180 665 430)">7</text>
+  </g>
+  <text x="635" y="468" text-anchor="middle" font-family="Georgia,serif" font-size="8.5" fill="rgba(255,255,255,0.28)" letter-spacing="1.5">CARTE BANCO</text>
+
+  <!-- Discard tray -->
+  <rect x="410" y="390" width="80" height="60" rx="4" fill="rgba(0,0,0,0.3)" stroke="rgba(200,160,0,0.3)" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="450" y="415" text-anchor="middle" font-family="Georgia,serif" font-size="8" fill="rgba(255,255,255,0.22)" letter-spacing="1">SCARTI</text>
+
+  <!-- CROUPIER -->
+  <text x="450" y="486" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="12" fill="rgba(255,255,255,0.28)" letter-spacing="4">— CROUPIER —</text>
+
+  <!-- ════ PLAYER SEATS (top arc) ════ -->
+  <!-- angles: 205° 221.25° 237.5° 253.75° 270° 286.25° 302.5° 318.75° 335° -->
+  <!-- Seat positions (cx, cy) computed with rx=344, ry=181 from (450,265): -->
+  <!-- 1: (139,188)  2:(191,146)  3:(265,112)  4:(354,91)  5:(450,84) -->
+  <!-- 6:(546,91)    7:(635,112)  8:(709,146)  9:(761,188) -->
+
+  <!-- Connecting line from seat to divider area -->
+  <g stroke="rgba(200,160,0,0.15)" stroke-width="1" fill="none">
+    <line x1="139" y1="188" x2="200" y2="220"/>
+    <line x1="191" y1="146" x2="240" y2="195"/>
+    <line x1="265" y1="112" x2="300" y2="175"/>
+    <line x1="354" y1="91"  x2="380" y2="175"/>
+    <line x1="450" y1="84"  x2="450" y2="175"/>
+    <line x1="546" y1="91"  x2="520" y2="175"/>
+    <line x1="635" y1="112" x2="600" y2="175"/>
+    <line x1="709" y1="146" x2="660" y2="195"/>
+    <line x1="761" y1="188" x2="700" y2="220"/>
+  </g>
+
+  <!-- Seat circles -->
+  <g filter="url(#glow)">
+    <!-- Seat 1 -->
+    <circle cx="139" cy="188" r="22" fill="#0d3018" stroke="#c8a000" stroke-width="2"/>
+    <text x="139" y="194" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#c8a000">1</text>
+    <!-- Seat 2 -->
+    <circle cx="191" cy="146" r="22" fill="#0d3018" stroke="#c8a000" stroke-width="2"/>
+    <text x="191" y="152" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#c8a000">2</text>
+    <!-- Seat 3 -->
+    <circle cx="265" cy="112" r="22" fill="#0d3018" stroke="#c8a000" stroke-width="2"/>
+    <text x="265" y="118" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#c8a000">3</text>
+    <!-- Seat 4 -->
+    <circle cx="354" cy="91" r="22" fill="#0d3018" stroke="#c8a000" stroke-width="2"/>
+    <text x="354" y="97" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#c8a000">4</text>
+    <!-- Seat 5 (top center, BANCHIERE position) -->
+    <circle cx="450" cy="84" r="24" fill="#1a1200" stroke="#e8c000" stroke-width="2.5"/>
+    <text x="450" y="80" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="rgba(255,220,80,0.7)" letter-spacing="1">BANCO</text>
+    <text x="450" y="94" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#e8c000">5</text>
+    <!-- Seat 6 -->
+    <circle cx="546" cy="91" r="22" fill="#0d3018" stroke="#c8a000" stroke-width="2"/>
+    <text x="546" y="97" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#c8a000">6</text>
+    <!-- Seat 7 -->
+    <circle cx="635" cy="112" r="22" fill="#0d3018" stroke="#c8a000" stroke-width="2"/>
+    <text x="635" y="118" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#c8a000">7</text>
+    <!-- Seat 8 -->
+    <circle cx="709" cy="146" r="22" fill="#0d3018" stroke="#c8a000" stroke-width="2"/>
+    <text x="709" y="152" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#c8a000">8</text>
+    <!-- Seat 9 -->
+    <circle cx="761" cy="188" r="22" fill="#0d3018" stroke="#c8a000" stroke-width="2"/>
+    <text x="761" y="194" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#c8a000">9</text>
+  </g>
+
+  <!-- ════ SABOT (shoe) ════ -->
+  <!-- Near position 1, to the left -->
+  <g transform="translate(63, 230)">
+    <rect x="0" y="0" width="52" height="34" rx="8" fill="#3a2010" stroke="#c8a000" stroke-width="1.5"/>
+    <rect x="6" y="4" width="40" height="26" rx="5" fill="#2a1808" stroke="rgba(200,160,0,0.4)" stroke-width="1"/>
+    <!-- Cards sticking out -->
+    <rect x="30" y="-8" width="12" height="18" rx="2" fill="#f0ead8" stroke="rgba(0,0,0,0.3)" stroke-width="0.8"/>
+    <rect x="38" y="-6" width="12" height="18" rx="2" fill="#f0ead8" stroke="rgba(0,0,0,0.3)" stroke-width="0.8"/>
+    <text x="26" y="21" text-anchor="middle" font-family="Georgia,serif" font-size="8" fill="rgba(200,160,0,0.8)" letter-spacing="0.5">SABOT</text>
+  </g>
+
+  <!-- ════ CHIPS on table ════ -->
+  <!-- A few decorative chip stacks -->
+  <g opacity="0.7">
+    <!-- Stack near PUNTO zone -->
+    <circle cx="395" cy="310" r="11" fill="#c00028" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"/>
+    <circle cx="395" cy="306" r="11" fill="#c00028" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"/>
+    <circle cx="395" cy="302" r="11" fill="#c00028" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"/>
+    <!-- Stack near BANCO zone -->
+    <circle cx="510" cy="310" r="11" fill="#1a40b0" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"/>
+    <circle cx="510" cy="306" r="11" fill="#1a40b0" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"/>
+    <circle cx="510" cy="302" r="11" fill="#1a40b0" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"/>
+  </g>
+
+  <!-- ════ TITLE LABEL ════ -->
+  <text x="450" y="241" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="13" fill="rgba(200,160,0,0.35)" letter-spacing="6">BACCARÀ — CHEMIN DE FER</text>
+
+  <!-- Bottom corner ADM badge -->
+  <rect x="12" y="468" width="58" height="20" rx="4" fill="rgba(0,0,0,0.4)" stroke="rgba(200,160,0,0.3)" stroke-width="1"/>
+  <text x="41" y="482" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="rgba(200,160,0,0.6)" letter-spacing="1">ADM ♦ 6 DECK</text>
+</svg>
