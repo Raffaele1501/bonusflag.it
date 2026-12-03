@@ -492,10 +492,35 @@
     <span class="info-chip">✓ Confronto gratuito</span>
   </div>
 
-  <!-- SLOT GIF -->
-  <div style="text-align:center; margin-bottom:20px;">
-    <img src="img/slot.gif" alt="Las Vegas Slot Machine" style="max-height:200px; border-radius:12px; display:inline-block;"/>
+  <!-- SLOT GIF + CALENDAR -->
+  <div style="display:flex; align-items:center; justify-content:center; gap:24px; margin-bottom:20px; flex-wrap:wrap;">
+    <img src="img/slot.gif" alt="Las Vegas Slot Machine" style="max-height:200px; border-radius:12px;"/>
+    <div id="cal-widget" style="
+      background:rgba(255,255,255,0.04);
+      border:1px solid rgba(0,229,255,0.2);
+      border-radius:14px;
+      padding:20px 28px;
+      text-align:center;
+      min-width:160px;
+      box-shadow:0 0 24px rgba(0,229,255,0.08);
+    ">
+      <div id="cal-month" style="font-family:'Montserrat',sans-serif; font-size:0.75rem; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--cyan); margin-bottom:4px;"></div>
+      <div id="cal-day" style="font-family:'Montserrat',sans-serif; font-size:4rem; font-weight:800; color:#ffffff; line-height:1;"></div>
+      <div id="cal-weekday" style="font-family:'Inter',sans-serif; font-size:0.78rem; font-weight:500; color:rgba(255,255,255,0.4); margin-top:6px; text-transform:uppercase; letter-spacing:1px;"></div>
+      <div id="cal-year" style="font-family:'Inter',sans-serif; font-size:0.72rem; color:rgba(255,255,255,0.2); margin-top:4px;"></div>
+    </div>
   </div>
+  <script>
+    (function(){
+      var MONTHS = ['Gennaio','Febbraio','Marzo','Aprile','Maggio','Giugno','Luglio','Agosto','Settembre','Ottobre','Novembre','Dicembre'];
+      var DAYS   = ['Domenica','Lunedì','Martedì','Mercoledì','Giovedì','Venerdì','Sabato'];
+      var now = new Date();
+      document.getElementById('cal-month').textContent   = MONTHS[now.getMonth()];
+      document.getElementById('cal-day').textContent     = now.getDate();
+      document.getElementById('cal-weekday').textContent = DAYS[now.getDay()];
+      document.getElementById('cal-year').textContent    = now.getFullYear();
+    })();
+  </script>
 
   <!-- TABLE -->
   <div class="table-wrap">
