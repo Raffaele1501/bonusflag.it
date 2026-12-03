@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Roulette Gratis Online – Gioca alla Roulette Demo | BonusFlag.it</title>
+  <meta name="description" content="Gioca gratis alla roulette online demo senza iscrizione e senza deposito. Prova le migliori roulette dei casino AAMS direttamente su BonusFlag.it."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --navy:   #1c2033;
+      --navy2:  #161928;
+      --navy3:  #232840;
+      --cyan:   #00e5ff;
+      --cyan2:  #00b8d4;
+      --blue:   #4d9fff;
+      --white:  #ffffff;
+      --star:   #f5a623;
+      --green:  #00e5a0;
+      --red:    #e03e3e;
+      --r:      10px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--navy); color: var(--white); overflow-x: hidden; }
+
+    /* ── HEADER ── */
+    header { background: #ffffff; border-bottom: 1px solid #e2e8f0; position: sticky; top: 0; z-index: 100; }
+    .header-top { display: flex; align-items: center; padding: 10px 48px; gap: 48px; border-bottom: 1px solid #e8edf4; }
+    .logo-wrap { display: flex; align-items: center; flex-shrink: 0; }
+    .logo-svg { width: 130px; height: 60px; }
+    .nav-top { display: flex; align-items: center; gap: 0; flex: 1; }
+    .nav-top a, .nav-top .drop-btn {
+      font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.8px;
+      text-transform: uppercase; color: #2d3a4e; text-decoration: none; padding: 8px 14px;
+      transition: color .2s; white-space: nowrap; background: none; border: none; cursor: pointer;
+      display: flex; align-items: center; gap: 5px;
+    }
+    .nav-top a:hover, .nav-top .drop-btn:hover { color: var(--cyan2); }
+    .nav-top a.active { color: var(--cyan2); }
+    .drop-wrap { position: relative; }
+    .drop-menu {
+      display: none; position: absolute; top: 100%; left: 0;
+      background: #ffffff; border: 1px solid #e2e8f0; border-radius: var(--r);
+      min-width: 200px; box-shadow: 0 8px 32px rgba(0,0,0,0.1); z-index: 200; padding: 6px 0;
+    }
+    .drop-wrap:hover .drop-menu { display: block; }
+    .drop-menu a {
+      display: block; padding: 9px 18px; font-size: 0.8rem; font-weight: 500; color: #2d3a4e;
+      text-decoration: none; transition: background .15s, color .15s;
+      font-family: 'Inter', sans-serif; letter-spacing: 0; text-transform: none;
+    }
+    .drop-menu a:hover { background: #f4f8ff; color: var(--cyan2); }
+    .chevron { font-size: 0.6rem; }
+    .hamburger { display: none; margin-left: auto; background: none; border: none; cursor: pointer; flex-direction: column; gap: 5px; padding: 4px; }
+    .hamburger span { display: block; width: 22px; height: 2px; background: #2d3a4e; border-radius: 2px; transition: all .3s; }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .mobile-nav { display: none; flex-direction: column; background: #fff; border-top: 1px solid #e2e8f0; padding: 12px 24px; }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a { color: #2d3a4e; text-decoration: none; font-size: 0.88rem; font-weight: 600; padding: 10px 0; border-bottom: 1px solid #eef2f7; font-family: 'Montserrat', sans-serif; text-transform: uppercase; letter-spacing: 0.5px; }
+    .mobile-nav a:hover { color: var(--cyan2); }
+
+    /* ── BREADCRUMB ── */
+    .breadcrumb { max-width: 1300px; margin: 0 auto; padding: 14px 48px 0; display: flex; align-items: center; gap: 7px; font-size: 0.74rem; color: rgba(255,255,255,0.3); }
+    .breadcrumb a { color: rgba(255,255,255,0.4); text-decoration: none; transition: color .2s; }
+    .breadcrumb a:hover { color: var(--cyan); }
+    .breadcrumb span { color: rgba(255,255,255,0.55); }
+
+    /* ── MAIN ── */
+    main { padding: 20px 48px 64px; max-width: 1300px; margin: 0 auto; }
+
+    /* ── TITLE + CALENDAR ROW ── */
+    .top-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 24px; flex-wrap: wrap; }
+    .page-title h1 { font-family: 'Montserrat', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--white); letter-spacing: -0.3px; }
+    .page-title h1 span { color: var(--cyan); }
+    .page-title p { font-size: 0.84rem; color: rgba(255,255,255,0.4); margin-top: 6px; line-height: 1.6; }
+    .cal-box {
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(0,229,255,0.2);
+      border-radius: 14px; padding: 16px 24px; text-align: center; min-width: 150px;
+      box-shadow: 0 0 24px rgba(0,229,255,0.08); flex-shrink: 0;
+    }
+    .cal-month { font-family: 'Montserrat',sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--cyan); margin-bottom: 2px; }
+    .cal-day   { font-family: 'Montserrat',sans-serif; font-size: 3.5rem; font-weight: 800; color: #fff; line-height: 1; }
+    .cal-week  { font-size: 0.76rem; color: rgba(255,255,255,0.4); margin-top: 4px; text-transform: uppercase; letter-spacing: 1px; }
+    .cal-year  { font-size: 0.7rem; color: rgba(255,255,255,0.2); margin-top: 2px; }
+
+    /* ── ROULETTE GAME BOX ── */
+    .game-box {
+      background: rgba(10,8,20,0.7);
+      border: 1px solid rgba(0,229,255,0.2);
+      border-radius: 16px; padding: 32px 24px;
+      margin-bottom: 48px;
+      box-shadow: 0 0 60px rgba(0,0,0,0.5);
+      position: relative;
+    }
+    .game-box::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--red), #c8a000, var(--red));
+      border-radius: 16px 16px 0 0;
+    }
+    .game-inner { display: flex; align-items: center; gap: 40px; flex-wrap: wrap; justify-content: center; }
+
+    /* Wheel */
+    .wheel-wrap { position: relative; flex-shrink: 0; }
+    #rouletteCanvas { display: block; }
+    .wheel-pointer {
+      position: absolute; top: -8px; left: 50%; transform: translateX(-50%);
+      width: 0; height: 0;
+      border-left: 10px solid transparent;
+      border-right: 10px solid transparent;
+      border-top: 20px solid #c8a000;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+    }
+
+    /* Controls */
+    .game-controls { display: flex; flex-direction: column; gap: 18px; min-width: 260px; }
+    .balance-row { display: flex; align-items: center; justify-content: space-between; }
+    .balance-label { font-size: 0.72rem; font-weight: 600; color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 1px; }
+    .balance-val { font-family: 'Montserrat', sans-serif; font-size: 1.4rem; font-weight: 800; color: var(--cyan); }
+
+    .chip-row { display: flex; gap: 10px; }
+    .chip {
+      width: 52px; height: 52px; border-radius: 50%;
+      border: 3px solid;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Montserrat', sans-serif; font-size: 0.75rem; font-weight: 800;
+      cursor: pointer; transition: transform .15s, box-shadow .15s;
+      user-select: none;
+    }
+    .chip:hover { transform: scale(1.08); }
+    .chip.selected { transform: scale(1.14); box-shadow: 0 0 16px currentColor; }
+    .chip-10  { border-color: #4d9fff; color: #4d9fff; background: rgba(77,159,255,0.12); }
+    .chip-50  { border-color: #f5a623; color: #f5a623; background: rgba(245,166,35,0.12); }
+    .chip-100 { border-color: #e03e3e; color: #e03e3e; background: rgba(224,62,62,0.12); }
+
+    .bet-row { display: flex; gap: 10px; flex-wrap: wrap; }
+    .bet-btn {
+      flex: 1; min-width: 70px; padding: 12px 8px; border-radius: 8px;
+      border: 2px solid; font-family: 'Montserrat', sans-serif;
+      font-size: 0.78rem; font-weight: 800; cursor: pointer;
+      transition: all .18s; display: flex; flex-direction: column; align-items: center; gap: 3px;
+      background: none; letter-spacing: 0.5px;
+    }
+    .bet-btn small { font-size: 0.6rem; font-weight: 600; opacity: 0.6; }
+    .bet-btn-red   { border-color: #e03e3e; color: #e03e3e; }
+    .bet-btn-black { border-color: rgba(255,255,255,0.4); color: rgba(255,255,255,0.7); }
+    .bet-btn-green { border-color: #00c05a; color: #00c05a; }
+    .bet-btn:hover { opacity: 0.85; transform: translateY(-1px); }
+    .bet-btn.active { background: rgba(255,255,255,0.08); }
+
+    .current-bet-row { display: flex; align-items: center; justify-content: space-between; }
+    .current-bet-label { font-size: 0.72rem; color: rgba(255,255,255,0.35); text-transform: uppercase; letter-spacing: 1px; }
+    .current-bet-val { font-family: 'Montserrat', sans-serif; font-size: 1rem; font-weight: 700; color: var(--white); }
+    .clear-btn { font-size: 0.65rem; color: rgba(255,255,255,0.3); cursor: pointer; text-decoration: underline; background: none; border: none; }
+    .clear-btn:hover { color: rgba(255,255,255,0.6); }
+
+    .spin-btn {
+      width: 100%; padding: 16px; border-radius: 10px;
+      background: linear-gradient(135deg, #c8a000, #e8c000);
+      border: none; cursor: pointer;
+      font-family: 'Montserrat', sans-serif; font-size: 1rem; font-weight: 800;
+      color: #0a0800; letter-spacing: 1px; text-transform: uppercase;
+      transition: transform .15s, box-shadow .15s;
+      box-shadow: 0 4px 20px rgba(200,160,0,0.4);
+    }
+    .spin-btn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 6px 28px rgba(200,160,0,0.55); }
+    .spin-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+    .result-box {
+      min-height: 56px; border-radius: 10px; padding: 12px 16px;
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Montserrat', sans-serif; font-size: 1rem; font-weight: 800;
+      text-align: center; letter-spacing: 0.5px;
+    }
+    .result-box.win  { background: rgba(0,229,160,0.12); border-color: rgba(0,229,160,0.3); color: var(--green); }
+    .result-box.lose { background: rgba(224,62,62,0.1); border-color: rgba(224,62,62,0.25); color: #ff6b6b; }
+    .result-box.neutral { color: rgba(255,255,255,0.35); font-size: 0.8rem; font-weight: 600; }
+
+    /* ── DESCRIPTION ── */
+    .desc-section {
+      margin-bottom: 48px; border-radius: var(--r);
+      background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07);
+      overflow: hidden; position: relative;
+    }
+    .desc-section::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--cyan), var(--blue), transparent); }
+    .desc-block { padding: 32px 40px; }
+    .desc-divider { height: 1px; background: rgba(255,255,255,0.06); margin: 0 40px; }
+    .desc-h2 { font-family: 'Montserrat', sans-serif; font-size: 1.3rem; font-weight: 800; color: var(--white); margin-bottom: 6px; }
+    .desc-subtitle { font-size: 0.85rem; color: var(--cyan); font-weight: 600; margin-bottom: 18px; }
+    .desc-h3 { font-family: 'Montserrat', sans-serif; font-size: 1.05rem; font-weight: 700; color: var(--white); margin-bottom: 12px; }
+    .desc-p { font-size: 0.88rem; color: rgba(255,255,255,0.65); line-height: 1.8; margin-bottom: 12px; }
+    .desc-p:last-child { margin-bottom: 0; }
+
+    /* ── CTA REAL MONEY ── */
+    .cta-real {
+      background: linear-gradient(135deg, rgba(224,62,62,0.12), rgba(200,160,0,0.08));
+      border: 1px solid rgba(224,62,62,0.3);
+      border-radius: 14px; padding: 32px 36px;
+      margin-bottom: 32px; text-align: center;
+    }
+    .cta-real h2 { font-family: 'Montserrat', sans-serif; font-size: 1.4rem; font-weight: 800; color: var(--white); margin-bottom: 8px; }
+    .cta-real p { font-size: 0.88rem; color: rgba(255,255,255,0.55); margin-bottom: 20px; line-height: 1.7; }
+
+    /* ── TABLE ── */
+    .table-wrap { border-radius: var(--r); overflow: hidden; border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 0 40px rgba(0,229,255,0.06); }
+    .tbl-head { display: grid; grid-template-columns: 280px 1fr 2fr 160px; background: var(--navy3); border-bottom: 2px solid rgba(0,229,255,0.2); padding: 0 24px; }
+    .th { padding: 16px 12px; font-size: 0.72rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,0.9); display: flex; align-items: center; }
+    .th.c { justify-content: center; }
+    .tbl-row { display: grid; grid-template-columns: 280px 1fr 2fr 160px; padding: 0 24px; border-bottom: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.04); transition: background .18s; align-items: center; min-height: 140px; }
+    .tbl-row:last-child { border-bottom: none; }
+    .tbl-row:hover { background: rgba(0,229,255,0.08); }
+    .tbl-row:nth-child(even) { background: rgba(255,255,255,0.02); }
+    .tbl-row:nth-child(even):hover { background: rgba(0,229,255,0.08); }
+    .td-brand { padding: 16px 12px; display: flex; align-items: center; position: relative; }
+    .brand-img-wrap { width: 220px; height: 110px; border-radius: 8px; background: #fff; border: 1px solid rgba(255,255,255,0.15); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; flex-shrink: 0; box-shadow: 0 2px 12px rgba(0,0,0,0.2); }
+    .brand-logo-img { max-width: 160px; max-height: 65px; object-fit: contain; }
+    .brand-placeholder { font-family: 'Montserrat', sans-serif; font-size: 1.3rem; font-weight: 800; color: #1c2033; text-align: center; padding: 8px; }
+    .brand-placeholder small { display: block; font-size: 0.6rem; font-weight: 600; color: #7a8fa6; letter-spacing: 1px; margin-top: 2px; }
+    .rank-badge { position: absolute; top: 8px; left: 8px; width: 28px; height: 28px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 0.72rem; font-weight: 800; color: var(--white); z-index: 2; }
+    .rank-1 { background: #d4a700; } .rank-2 { background: #8a9db5; } .rank-3 { background: #a0714a; } .rank-n { background: rgba(0,0,0,0.5); }
+    .td-stars { padding: 16px 12px; display: flex; align-items: center; justify-content: center; }
+    .stars-col { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+    .stars { display: flex; gap: 3px; }
+    .star { font-size: 1.1rem; }
+    .star.full { color: var(--star); } .star.half { color: var(--star); opacity: 0.5; } .star.empty { color: rgba(255,255,255,0.15); }
+    .score-num { font-size: 0.75rem; font-weight: 600; color: rgba(255,255,255,0.5); }
+    .td-promo { padding: 16px 20px; }
+    .promo-text { font-size: 0.95rem; font-weight: 700; color: var(--white); text-transform: uppercase; letter-spacing: 0.3px; line-height: 1.5; text-decoration: underline; text-decoration-color: rgba(255,255,255,0.4); text-underline-offset: 3px; }
+    .promo-sub { font-size: 0.78rem; color: rgba(255,255,255,0.65); margin-top: 8px; line-height: 1.5; }
+    .promo-tag { display: inline-flex; align-items: center; gap: 5px; margin-top: 10px; padding: 4px 10px; border-radius: 5px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.5px; background: rgba(0,200,224,0.12); border: 1px solid rgba(0,200,224,0.25); color: var(--cyan); }
+    .td-cta { padding: 16px 12px; display: flex; align-items: center; justify-content: center; }
+    .cta-btn { display: inline-block; padding: 12px 28px; border-radius: 7px; background: var(--cyan); color: #0a1020; font-family: 'Montserrat', sans-serif; font-size: 0.82rem; font-weight: 800; text-decoration: none; letter-spacing: 0.5px; text-transform: uppercase; transition: background .2s, transform .15s, box-shadow .2s; white-space: nowrap; text-align: center; box-shadow: 0 4px 20px rgba(0,229,255,0.35); }
+    .cta-btn:hover { background: #33eeff; transform: translateY(-1px); box-shadow: 0 6px 28px rgba(0,229,255,0.5); }
+
+    /* ── FOOTER ── */
+    footer { background: var(--navy2); border-top: 1px solid rgba(255,255,255,0.06); padding: 40px 48px 24px; }
+    .footer-inner { max-width: 1300px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 32px; padding-bottom: 28px; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .f-brand .f-logo { display: flex; align-items: center; margin-bottom: 10px; }
+    .f-desc { font-size: 0.78rem; color: rgba(255,255,255,0.35); line-height: 1.7; max-width: 260px; }
+    .f-col h6 { font-size: 0.65rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-bottom: 14px; }
+    .f-col ul { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+    .f-col a { font-size: 0.8rem; color: rgba(255,255,255,0.4); text-decoration: none; transition: color .2s; }
+    .f-col a:hover { color: var(--cyan); }
+    .footer-bottom { max-width: 1300px; margin: 20px auto 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    .footer-bottom p { font-size: 0.7rem; color: rgba(255,255,255,0.25); }
+    .adm-row { display: flex; gap: 6px; }
+    .adm-chip { font-size: 0.62rem; font-weight: 700; padding: 3px 9px; border-radius: 5px; border: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.3); letter-spacing: 0.5px; }
+    .warning { max-width: 1300px; margin: 16px auto 0; font-size: 0.68rem; color: rgba(255,255,255,0.2); line-height: 1.6; text-align: center; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.05); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1100px) { .tbl-head, .tbl-row { grid-template-columns: 220px 1fr 2fr 140px; } .brand-img-wrap { width: 180px; } }
+    @media (max-width: 900px) {
+      .header-top { padding: 10px 20px; } .nav-top { display: none; } .hamburger { display: flex; }
+      .breadcrumb { padding: 12px 20px 0; } main { padding: 16px 20px 48px; }
+      .tbl-head { display: none; }
+      .tbl-row { grid-template-columns: 1fr 1fr; grid-template-rows: auto auto auto; min-height: unset; padding: 20px; gap: 16px; }
+      .td-brand { grid-column: 1 / -1; padding: 0; } .brand-img-wrap { width: 100%; height: 100px; }
+      .td-stars { grid-column: 1; padding: 0; justify-content: flex-start; } .td-cta { grid-column: 2; padding: 0; } .td-promo { grid-column: 1 / -1; padding: 0; }
+      footer { padding: 32px 20px 20px; } .footer-inner { flex-direction: column; } .footer-bottom { flex-direction: column; align-items: flex-start; }
+      .game-inner { flex-direction: column; } .top-row { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 480px) { .tbl-row { grid-template-columns: 1fr; } .td-stars, .td-cta { grid-column: 1; } .cta-btn { width: 100%; } }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-top">
+    <a href="index.html" class="logo-wrap" style="text-decoration:none;">
+      <svg class="logo-svg" viewBox="0 0 130 60" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 4 C8 4, 40 8, 40 30 C40 52, 8 56, 8 56 Z" fill="#1a4fa0"/>
+        <path d="M8 4 C8 4, 40 8, 40 30 C40 52, 8 56, 8 56 L8 4Z" fill="#1e5cb8"/>
+        <rect x="6" y="2" width="3" height="56" rx="1.5" fill="#0d3080"/>
+        <text x="46" y="28" font-family="Montserrat,sans-serif" font-weight="800" font-size="16" fill="#1a3a6e">Bonus</text>
+        <text x="46" y="46" font-family="Montserrat,sans-serif" font-weight="800" font-size="18" fill="#c8b400">FLAG</text>
+        <text x="46" y="57" font-family="Inter,sans-serif" font-weight="500" font-size="7" fill="#8899bb" letter-spacing="1">THE BEST BONUS</text>
+      </svg>
+    </a>
+    <nav class="nav-top">
+      <a href="index.html">Home</a>
+      <div class="drop-wrap">
+        <button class="drop-btn">Bonus Casino <span class="chevron">▾</span></button>
+        <div class="drop-menu">
+          <a href="bonus-benvenuto.html">Bonus Benvenuto</a>
+          <a href="bonus-senza-deposito.html">Senza Deposito</a>
+        </div>
+      </div>
+      <div class="drop-wrap">
+        <button class="drop-btn">Slot For Fun <span class="chevron">▾</span></button>
+        <div class="drop-menu">
+          <a href="slot-gratis.html">Slot Gratis</a>
+        </div>
+      </div>
+      <a href="casino-live.html">Casino Live</a>
+      <a href="roulette-for-fun.html" class="active">Roulette For Fun</a>
+      <a href="cavalli.html">Cavalli</a>
+    </nav>
+    <button class="hamburger" id="ham" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="bonus-benvenuto.html">Bonus Benvenuto</a>
+    <a href="bonus-senza-deposito.html">Senza Deposito</a>
+    <a href="slot-gratis.html">Slot For Fun</a>
+    <a href="casino-live.html">Casino Live</a>
+    <a href="roulette-for-fun.html">Roulette For Fun</a>
+    <a href="cavalli.html">Cavalli</a>
+  </div>
+</header>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  <a href="index.html">Home</a><span>›</span><span>Roulette For Fun</span>
+</div>
+
+<!-- MAIN -->
+<main>
+
+  <!-- TITLE + CALENDAR -->
+  <div class="top-row">
+    <div class="page-title">
+      <h1>Roulette <span>Gratis Online</span></h1>
+      <p>Gioca online alla roulette demo — senza iscrizione, senza deposito</p>
+    </div>
+    <div class="cal-box">
+      <div class="cal-month" id="cal-month"></div>
+      <div class="cal-day"   id="cal-day"></div>
+      <div class="cal-week"  id="cal-week"></div>
+      <div class="cal-year"  id="cal-year"></div>
+    </div>
+  </div>
+
+  <!-- ROULETTE GAME -->
+  <div class="game-box">
+    <div class="game-inner">
+
+      <!-- Wheel -->
+      <div class="wheel-wrap">
+        <div class="wheel-pointer"></div>
+        <canvas id="rouletteCanvas" width="360" height="360"></canvas>
+      </div>
+
+      <!-- Controls -->
+      <div class="game-controls">
+        <div class="balance-row">
+          <span class="balance-label">Saldo</span>
+          <span class="balance-val" id="balance">€ 1.000</span>
+        </div>
+
+        <div>
+          <div style="font-size:0.68rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:10px;">Seleziona chip</div>
+          <div class="chip-row">
+            <div class="chip chip-10 selected" onclick="selectChip(10, this)">10</div>
+            <div class="chip chip-50"           onclick="selectChip(50, this)">50</div>
+            <div class="chip chip-100"          onclick="selectChip(100, this)">100</div>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-size:0.68rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:10px;">Punta su</div>
+          <div class="bet-row">
+            <button class="bet-btn bet-btn-red"   onclick="placeBet('red')"  >ROSSO<small>1:1</small></button>
+            <button class="bet-btn bet-btn-black" onclick="placeBet('black')">NERO<small>1:1</small></button>
+            <button class="bet-btn bet-btn-green" onclick="placeBet('zero')" >ZERO<small>35:1</small></button>
+          </div>
+        </div>
+
+        <div class="current-bet-row">
+          <div>
+            <div class="current-bet-label">Puntata</div>
+            <div class="current-bet-val" id="currentBet">— nessuna —</div>
+          </div>
+          <button class="clear-btn" onclick="clearBet()">Cancella</button>
+        </div>
+
+        <button class="spin-btn" id="spinBtn" onclick="spinWheel()">🎰 GIRA LA RUOTA</button>
+
+        <div class="result-box neutral" id="resultBox">Premi GIRA per iniziare!</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- DESCRIPTION -->
+  <div class="desc-section">
+    <div class="desc-block">
+      <h2 class="desc-h2">Roulette gratis online demo</h2>
+      <p class="desc-subtitle">Le roulette online gratis disponibili</p>
+      <p class="desc-p">In questa sezione potrai provare una selezione di demo Roulette gratis dei casino online senza iscrizione e senza deposito.</p>
+      <p class="desc-p">Questa sezione nasce per la nostra passione per il gioco da casinò. Il gioco inteso come un'esperienza divertente e positiva mirata all'intrattenimento, offrendo la possibilità ai nostri lettori di poter giocare non solo alle roulette ma anche a slot e molto altro.</p>
+      <p class="desc-p">Scegli la tua roulette gratis preferita e divertiti.</p>
+    </div>
+    <div class="desc-divider"></div>
+    <div class="desc-block">
+      <h3 class="desc-h3">Le Roulette di Bonusflag</h3>
+      <p class="desc-p">La nostra redazione ha selezionato giochi da casinò online gratis dando la possibilità a tutti i lettori di poter giocare gratis alla roulette, alle slot, video slot e molto altro.</p>
+      <p class="desc-p">Provando e testando le migliori versioni di Roulette gratis avrai la possibilità di scegliere la versione che più ti piace. Con Bonusflag.it avrai la possibilità di provare il divertimento delle Roulette gratis senza iscrizione e depositi.</p>
+    </div>
+    <div class="desc-divider"></div>
+    <div class="desc-block">
+      <h3 class="desc-h3">Prova la Roulette senza deposito</h3>
+      <p class="desc-p">Il gioco roulette gratis è una demo del gioco della roulette che ti permette di giocare e di provare questo gioco presente nei migliori casinò online con licenza AAMS. Potrai in modo sicuro e senza rischi farti un'idea del gioco, capire le regole e magari studiare strategie vincenti.</p>
+    </div>
+    <div class="desc-divider"></div>
+    <div class="desc-block">
+      <h3 class="desc-h3">Le Roulette gratis dei Migliori Casino Online AAMS</h3>
+      <p class="desc-p">Le Roulette presenti in questa pagina sono la versione gratuita di tutte le Roulette che troveresti all'interno dei casinò online con licenza AAMS. Quelle che trovi in questa pagina sono la versione gratuita di tutte le migliori roulette che puoi trovare all'interno dei casino online italiani con licenza AAMS. Quindi cosa aspetti, dai il via al divertimento con le migliori roulette gratis che puoi trovare online.</p>
+    </div>
+    <div class="desc-divider"></div>
+    <div class="desc-block">
+      <h3 class="desc-h3">Gioca alla Roulette gratis senza deposito</h3>
+      <p class="desc-p">Vi sono diversi tipi di roulette, nel seguente elenco offerto dalla nostra redazione potrai trovare regole sul gioco ed offerte senza deposito dei casinò online AAMS.</p>
+    </div>
+  </div>
+
+  <!-- CTA REAL MONEY -->
+  <div class="cta-real">
+    <h2>Vuoi giocare alla roulette con soldi veri?</h2>
+    <p>Abbiamo selezionato per te i migliori casinò online che dispongono di roulette online. Sfrutta i bonus di benvenuto per tentare la sorte e divertirti giocando alle roulette online.</p>
+  </div>
+
+  <!-- TABLE -->
+  <div class="table-wrap">
+    <div class="tbl-head">
+      <div class="th">Brand</div>
+      <div class="th c">Voto Utenti</div>
+      <div class="th">Promozione</div>
+      <div class="th c">Accedere</div>
+    </div>
+
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-1">#1</div><img class="brand-logo-img" src="img/betflag.png" alt="BetFlag" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">BetFlag<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€5.000 CIE / €3.000 SPID</div><div class="promo-sub">Bonus senza deposito con CIE fino a €5.000 oppure con SPID fino a €3.000.</div><div class="promo-tag">⚡ Senza Deposito</div></div>
+      <div class="td-cta"><a href="https://info.betflag.it/promozioni-e-bonus/bonus-senza-deposito/?btag=PV33_DD47457597EF45568B76A028FA1E6A47" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-2">#2</div><img class="brand-logo-img" src="img/888casino.png" alt="888 Casino" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">888 Casino<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€1.000 + 50€ SPID</div><div class="promo-sub">Bonus benvenuto 100% fino a €1.000 + €50 gratis con SPID per i nuovi iscritti.</div><div class="promo-tag">⚡ €50 gratis con SPID</div></div>
+      <div class="td-cta"><a href="https://www.888casino.it/offerta-speciale/spid/" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-3">#3</div><img class="brand-logo-img" src="img/starcasino.png" alt="StarCasinò" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">StarCasinò<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€2.000 cashback + 100€ + 50 FS</div><div class="promo-sub">Cashback fino a €2.000 + €100 bonus + 50 Free Spin sul primo deposito.</div></div>
+      <div class="td-cta"><a href="https://offerte.starcasino.it/bonus-benvenuto-casino" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#4</div><img class="brand-logo-img" src="img/starvegas.png" alt="StarVegas" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">StarVegas<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€7.000 + 1.000 FS</div><div class="promo-sub">Bonus benvenuto 100% fino a €7.000 + 1.000 Free Spin sul primo deposito.</div></div>
+      <div class="td-cta"><a href="https://www.starvegas.it/landing/bonus-slot-benvenuto?hide=true&pid=000065bb0000004000000000&cid=67c0ae545e39ea000128b1bd" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#5</div><img class="brand-logo-img" src="img/admiralbet.png" alt="AdmiralBet" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">AdmiralBet<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€7.000 + 1.000 FS</div><div class="promo-sub">Bonus benvenuto 100% fino a €7.000 + 1.000 Free Spin sul primo deposito.</div></div>
+      <div class="td-cta"><a href="https://www.admiralbet.it/landing/bonus-benvenuto-slot-book-of-ra?hide=true&pid=671a54d5003a14a63a34937f&cid=67c0aaf85e39ea0001284e14" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#6</div><img class="brand-logo-img" src="img/snai.png" alt="SNAI" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">SNAI<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€1.000 subito + fino €2.000 ricarica</div><div class="promo-sub">€1.000 bonus benvenuto immediato + bonus sulle ricariche fino a €2.000 totali.</div></div>
+      <div class="td-cta"><a href="https://onlinepartner.snai.it/apigw/api/v1/campaign/host/partner-snai.flutterseatech.it/track?data=ZXNzZWxsZXxDMDAwMDAyMDV8MXw0Nnx8&checksum=4a9014ff6ca7cbf41af2018945032f692396829b&redirect=direct-link-url" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#7</div><img class="brand-logo-img" src="img/lottomatica.png" alt="Lottomatica" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Lottomatica<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€5.000 Play + €50 Real Bonus</div><div class="promo-sub">€5.000 in Play Bonus + €50 in bonus reale sul primo deposito.</div></div>
+      <div class="td-cta"><a href="https://bonus.lottomatica.it/welcomebonus-casino-affltm/" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#8</div><img class="brand-logo-img" src="img/bwin.png" alt="Bwin" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Bwin<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€100 + €3.000 + 200 FS</div><div class="promo-sub">€100 bonus immediato + deposito fino a €3.000 + 200 Free Spin.</div></div>
+      <div class="td-cta"><a href="https://www.bwin.it/it/engage/lan/casino/lp/big-casino/casino?sb=1&wm=5514013" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#9</div><img class="brand-logo-img" src="img/leovegas.png" alt="LeoVegas" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">LeoVegas<small>Casino</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">100 FS + €1.500 + 200 FS</div><div class="promo-sub">100 Free Spin senza deposito + bonus fino a €1.500 + 200 Free Spin.</div><div class="promo-tag">⚡ 100 FS Senza Deposito</div></div>
+      <div class="td-cta"><a href="https://www.leovegas.it/it-it/megaways?btag=661596_39288120aa4b41ed82269c82ab6e8851&pid=3640748&bid=17513" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#10</div><img class="brand-logo-img" src="img/williamhill.png" alt="William Hill" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">William Hill<small>Casino · Sport</small></div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€1.000 + 50 FS + 50€ SPID</div><div class="promo-sub">Bonus 100% fino a €1.000 + 50 Free Spin + €50 gratis con SPID.</div><div class="promo-tag">⚡ €50 con SPID</div></div>
+      <div class="td-cta"><a href="https://landing.williamhill.it/casino/welcome-2025?btag=a_211221b_834c_&utm_source=incomeaccess&utm_medium=affiliates&utm_campaign=834&utm_term=211221&utm_content=1744178&siteid=21122" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="f-brand">
+      <div class="f-logo">
+        <svg width="100" height="46" viewBox="0 0 130 60" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 4 C8 4, 40 8, 40 30 C40 52, 8 56, 8 56 Z" fill="#1a4fa0"/>
+          <rect x="6" y="2" width="3" height="56" rx="1.5" fill="#0d3080"/>
+          <text x="46" y="28" font-family="Montserrat,sans-serif" font-weight="800" font-size="16" fill="#ffffff">Bonus</text>
+          <text x="46" y="46" font-family="Montserrat,sans-serif" font-weight="800" font-size="18" fill="#c8b400">FLAG</text>
+          <text x="46" y="57" font-family="Inter,sans-serif" font-weight="500" font-size="7" fill="#8899bb" letter-spacing="1">THE BEST BONUS</text>
+        </svg>
+      </div>
+      <p class="f-desc">Confronto indipendente dei migliori bonus casino e scommesse in Italia. Piattaforme ADM certificate.</p>
+    </div>
+    <div class="f-col">
+      <h6>Sezioni</h6>
+      <ul>
+        <li><a href="bonus-benvenuto.html">Bonus Benvenuto</a></li>
+        <li><a href="bonus-senza-deposito.html">Senza Deposito</a></li>
+        <li><a href="roulette-for-fun.html">Roulette For Fun</a></li>
+        <li><a href="casino-live.html">Casino Live</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h6>Legale</h6>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookie.html">Cookie Policy</a></li>
+        <li><a href="termini.html">Termini d'Uso</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 BonusFlag.it — Il gioco è vietato ai minori di 18 anni.</p>
+    <div class="adm-row"><span class="adm-chip">ADM</span><span class="adm-chip">18+</span><span class="adm-chip">Gioco Responsabile</span></div>
+  </div>
+  <p class="warning">Il gioco è vietato ai minori di 18 anni e può causare dipendenza patologica. Per assistenza chiama il Numero Verde gratuito <strong>800 558 822</strong>. BonusFlag.it fornisce esclusivamente confronti informativi tra operatori autorizzati ADM e non gestisce gioco d'azzardo diretto.</p>
+</footer>
+
+<script>
+/* ── CALENDAR ── */
+(function(){
+  var M=['Gennaio','Febbraio','Marzo','Aprile','Maggio','Giugno','Luglio','Agosto','Settembre','Ottobre','Novembre','Dicembre'];
+  var D=['Domenica','Lunedì','Martedì','Mercoledì','Giovedì','Venerdì','Sabato'];
+  var n=new Date();
+  document.getElementById('cal-month').textContent=M[n.getMonth()];
+  document.getElementById('cal-day').textContent=n.getDate();
+  document.getElementById('cal-week').textContent=D[n.getDay()];
+  document.getElementById('cal-year').textContent=n.getFullYear();
+})();
+
+/* ── MOBILE MENU ── */
+function toggleMenu(){
+  document.getElementById('ham').classList.toggle('open');
+  document.getElementById('mobileNav').classList.toggle('open');
+}
+
+/* ── ROULETTE GAME ── */
+const WHEEL_ORDER = [0,32,15,19,4,21,2,25,17,34,6,27,13,36,11,30,8,23,10,5,24,16,33,1,20,14,31,9,22,18,29,7,28,12,35,3,26];
+const RED_NUMS = new Set([1,3,5,7,9,12,14,16,18,19,21,23,25,27,30,32,34,36]);
+
+let balance     = 1000;
+let selectedChip = 10;
+let currentBet  = null; // {type: 'red'|'black'|'zero', amount: N}
+let isSpinning  = false;
+let totalRotation = 0;
+
+const canvas = document.getElementById('rouletteCanvas');
+const ctx    = canvas.getContext('2d');
+
+function drawWheel(rotRad) {
+  const cx = 180, cy = 180, r = 168, innerR = 52;
+  const n  = 37, slice = (2 * Math.PI) / n;
+  ctx.clearRect(0, 0, 360, 360);
+
+  // Outer gold ring
+  ctx.beginPath(); ctx.arc(cx, cy, r + 10, 0, 2*Math.PI);
+  ctx.fillStyle = '#c8a000'; ctx.fill();
+
+  // Segments
+  for (let i = 0; i < n; i++) {
+    const a0 = rotRad + i * slice - Math.PI / 2;
+    const a1 = a0 + slice;
+    const num = WHEEL_ORDER[i];
+
+    ctx.beginPath(); ctx.moveTo(cx, cy);
+    ctx.arc(cx, cy, r, a0, a1); ctx.closePath();
+    ctx.fillStyle = num === 0 ? '#1a7a1a' : RED_NUMS.has(num) ? '#b02828' : '#141414';
+    ctx.fill();
+    ctx.strokeStyle = '#c8a000'; ctx.lineWidth = 1; ctx.stroke();
+
+    // Number
+    const mid = a0 + slice / 2;
+    const tr  = r * 0.72;
+    const tx  = cx + tr * Math.cos(mid);
+    const ty  = cy + tr * Math.sin(mid);
+    ctx.save();
+    ctx.translate(tx, ty); ctx.rotate(mid + Math.PI / 2);
+    ctx.fillStyle = '#fff';
+    ctx.font = 'bold 10px Arial';
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText(num, 0, 0);
+    ctx.restore();
+  }
+
+  // Inner circle
+  ctx.beginPath(); ctx.arc(cx, cy, innerR, 0, 2*Math.PI);
+  ctx.fillStyle = '#0d0d1a'; ctx.fill();
+  ctx.strokeStyle = '#c8a000'; ctx.lineWidth = 3; ctx.stroke();
+
+  // Center dot
+  ctx.beginPath(); ctx.arc(cx, cy, 10, 0, 2*Math.PI);
+  ctx.fillStyle = '#c8a000'; ctx.fill();
+}
+
+drawWheel(0);
+
+function selectChip(val, el) {
+  selectedChip = val;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('selected'));
+  el.classList.add('selected');
+}
+
+function placeBet(type) {
+  if (isSpinning) return;
+  if (balance < selectedChip) {
+    document.getElementById('resultBox').className = 'result-box lose';
+    document.getElementById('resultBox').textContent = 'Saldo insufficiente!';
+    return;
+  }
+  currentBet = { type, amount: (currentBet && currentBet.type === type ? currentBet.amount : 0) + selectedChip };
+  updateBetDisplay();
+  document.querySelectorAll('.bet-btn').forEach(b => b.classList.remove('active'));
+  document.querySelector('.bet-btn-' + (type === 'zero' ? 'green' : type)).classList.add('active');
+}
+
+function clearBet() {
+  currentBet = null;
+  updateBetDisplay();
+  document.querySelectorAll('.bet-btn').forEach(b => b.classList.remove('active'));
+}
+
+function updateBetDisplay() {
+  const el = document.getElementById('currentBet');
+  if (!currentBet) { el.textContent = '— nessuna —'; return; }
+  const labels = { red: 'Rosso', black: 'Nero', zero: 'Zero' };
+  el.textContent = labels[currentBet.type] + ' — €' + currentBet.amount;
+}
+
+function spinWheel() {
+  if (isSpinning) return;
+  if (!currentBet) {
+    document.getElementById('resultBox').className = 'result-box lose';
+    document.getElementById('resultBox').textContent = 'Seleziona una puntata prima di girare!';
+    return;
+  }
+  if (balance < currentBet.amount) {
+    document.getElementById('resultBox').className = 'result-box lose';
+    document.getElementById('resultBox').textContent = 'Saldo insufficiente!';
+    return;
+  }
+
+  isSpinning = true;
+  balance -= currentBet.amount;
+  updateBalanceDisplay();
+  document.getElementById('spinBtn').disabled = true;
+  document.getElementById('resultBox').className = 'result-box neutral';
+  document.getElementById('resultBox').textContent = '🎰 Girando...';
+
+  // Pick random result
+  const resultIdx = Math.floor(Math.random() * 37);
+  const resultNum = WHEEL_ORDER[resultIdx];
+  const sliceDeg  = 360 / 37;
+
+  // Animate
+  const extraSpins = 4 + Math.floor(Math.random() * 3);
+  const currentPos = (resultIdx * sliceDeg + totalRotation) % 360;
+  let additional   = (360 - currentPos) % 360;
+  if (additional < 5) additional += 360;
+  const addDeg = extraSpins * 360 + additional;
+  totalRotation += addDeg;
+
+  const startRot = (totalRotation - addDeg) * Math.PI / 180;
+  const endRot   = totalRotation * Math.PI / 180;
+  const duration = 4000 + Math.random() * 1000;
+  const startTime = performance.now();
+
+  function easeOut(t) { return 1 - Math.pow(1 - t, 4); }
+
+  function animate(now) {
+    const t = Math.min((now - startTime) / duration, 1);
+    const rot = startRot + (endRot - startRot) * easeOut(t);
+    drawWheel(rot);
+    if (t < 1) { requestAnimationFrame(animate); return; }
+    // Done
+    isSpinning = false;
+    document.getElementById('spinBtn').disabled = false;
+    resolveResult(resultNum);
+  }
+
+  requestAnimationFrame(animate);
+}
+
+function resolveResult(num) {
+  const isRed   = RED_NUMS.has(num);
+  const isZero  = num === 0;
+  const isBlack = !isRed && !isZero;
+  const type    = currentBet.type;
+  const bet     = currentBet.amount;
+  let winnings  = 0;
+  let msg       = '';
+
+  if (type === 'red'   && isRed  ) winnings = bet * 2;
+  if (type === 'black' && isBlack) winnings = bet * 2;
+  if (type === 'zero'  && isZero ) winnings = bet * 36;
+
+  const colorLabel = isZero ? '🟢 ZERO' : isRed ? '🔴 ' + num : '⚫ ' + num;
+
+  if (winnings > 0) {
+    balance += winnings;
+    msg = colorLabel + ' — Hai vinto €' + (winnings - bet) + '!';
+    document.getElementById('resultBox').className = 'result-box win';
+  } else {
+    msg = colorLabel + ' — Puntata persa.';
+    document.getElementById('resultBox').className = 'result-box lose';
+  }
+
+  document.getElementById('resultBox').textContent = msg;
+  updateBalanceDisplay();
+
+  if (balance <= 0) {
+    balance = 1000;
+    setTimeout(() => {
+      document.getElementById('resultBox').className = 'result-box neutral';
+      document.getElementById('resultBox').textContent = 'Saldo esaurito — ricaricato a €1.000!';
+      updateBalanceDisplay();
+    }, 2500);
+  }
+
+  clearBet();
+}
+
+function updateBalanceDisplay() {
+  document.getElementById('balance').textContent = '€ ' + balance.toLocaleString('it-IT');
+}
+</script>
+</body>
+</html>
