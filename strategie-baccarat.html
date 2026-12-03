@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Strategie Baccarat – Come Vincere al Baccarat Online | BonusFlag.it</title>
+  <meta name="description" content="Scopri le migliori strategie per giocare a baccarat online: Martingale, Fibonacci, Paroli, D'Alembert e molto altro. Guida completa per il baccarat nei casino AAMS."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --navy:   #1c2033;
+      --navy2:  #161928;
+      --navy3:  #232840;
+      --cyan:   #00e5ff;
+      --cyan2:  #00b8d4;
+      --blue:   #4d9fff;
+      --white:  #ffffff;
+      --star:   #f5a623;
+      --green:  #00e5a0;
+      --gold:   #c8a000;
+      --r:      10px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--navy); color: var(--white); overflow-x: hidden; }
+
+    /* ── HEADER ── */
+    header { background: #ffffff; border-bottom: 1px solid #e2e8f0; position: sticky; top: 0; z-index: 100; }
+    .header-top { display: flex; align-items: center; padding: 10px 48px; gap: 48px; border-bottom: 1px solid #e8edf4; }
+    .logo-wrap { display: flex; align-items: center; flex-shrink: 0; }
+    .logo-svg { width: 130px; height: 60px; }
+    .nav-top { display: flex; align-items: center; gap: 0; flex: 1; }
+    .nav-top a, .nav-top .drop-btn {
+      font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.8px;
+      text-transform: uppercase; color: #2d3a4e; text-decoration: none; padding: 8px 14px;
+      transition: color .2s; white-space: nowrap; background: none; border: none; cursor: pointer;
+      display: flex; align-items: center; gap: 5px;
+    }
+    .nav-top a:hover, .nav-top .drop-btn:hover { color: var(--cyan2); }
+    .nav-top a.active { color: var(--cyan2); }
+    .drop-wrap { position: relative; }
+    .drop-menu {
+      display: none; position: absolute; top: 100%; left: 0;
+      background: #ffffff; border: 1px solid #e2e8f0; border-radius: var(--r);
+      min-width: 200px; box-shadow: 0 8px 32px rgba(0,0,0,0.1); z-index: 200; padding: 6px 0;
+    }
+    .drop-wrap:hover .drop-menu { display: block; }
+    .drop-menu a {
+      display: block; padding: 9px 18px; font-size: 0.8rem; font-weight: 500; color: #2d3a4e;
+      text-decoration: none; transition: background .15s, color .15s;
+      font-family: 'Inter', sans-serif; letter-spacing: 0; text-transform: none;
+    }
+    .drop-menu a:hover { background: #f4f8ff; color: var(--cyan2); }
+    .chevron { font-size: 0.6rem; }
+    .hamburger { display: none; margin-left: auto; background: none; border: none; cursor: pointer; flex-direction: column; gap: 5px; padding: 4px; }
+    .hamburger span { display: block; width: 22px; height: 2px; background: #2d3a4e; border-radius: 2px; transition: all .3s; }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .mobile-nav { display: none; flex-direction: column; background: #fff; border-top: 1px solid #e2e8f0; padding: 12px 24px; }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a { color: #2d3a4e; text-decoration: none; font-size: 0.88rem; font-weight: 600; padding: 10px 0; border-bottom: 1px solid #eef2f7; font-family: 'Montserrat', sans-serif; text-transform: uppercase; letter-spacing: 0.5px; }
+    .mobile-nav a:hover { color: var(--cyan2); }
+
+    /* ── BREADCRUMB ── */
+    .breadcrumb { max-width: 1300px; margin: 0 auto; padding: 14px 48px 0; display: flex; align-items: center; gap: 7px; font-size: 0.74rem; color: rgba(255,255,255,0.3); }
+    .breadcrumb a { color: rgba(255,255,255,0.4); text-decoration: none; transition: color .2s; }
+    .breadcrumb a:hover { color: var(--cyan); }
+    .breadcrumb span { color: rgba(255,255,255,0.55); }
+
+    /* ── MAIN ── */
+    main { padding: 20px 48px 64px; max-width: 1300px; margin: 0 auto; }
+
+    /* ── TITLE + CALENDAR ── */
+    .top-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 32px; flex-wrap: wrap; }
+    .page-title h1 { font-family: 'Montserrat', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--white); }
+    .page-title h1 span { color: var(--gold); }
+    .page-title p { font-size: 0.84rem; color: rgba(255,255,255,0.4); margin-top: 6px; line-height: 1.6; }
+    .cal-box {
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(0,229,255,0.2);
+      border-radius: 14px; padding: 16px 24px; text-align: center; min-width: 150px;
+      box-shadow: 0 0 24px rgba(0,229,255,0.08); flex-shrink: 0;
+    }
+    .cal-month { font-family: 'Montserrat',sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--cyan); margin-bottom: 2px; }
+    .cal-day   { font-family: 'Montserrat',sans-serif; font-size: 3.5rem; font-weight: 800; color: #fff; line-height: 1; }
+    .cal-week  { font-size: 0.76rem; color: rgba(255,255,255,0.4); margin-top: 4px; text-transform: uppercase; letter-spacing: 1px; }
+    .cal-year  { font-size: 0.7rem; color: rgba(255,255,255,0.2); margin-top: 2px; }
+
+    /* ── INTRO CARD ── */
+    .intro-card {
+      background: rgba(200,160,0,0.07); border: 1px solid rgba(200,160,0,0.25);
+      border-radius: 14px; padding: 28px 36px; margin-bottom: 40px;
+      display: flex; gap: 32px; align-items: flex-start; flex-wrap: wrap;
+      position: relative; overflow: hidden;
+    }
+    .intro-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--gold), #e8d060, transparent); }
+    .intro-icon { font-size: 3.5rem; flex-shrink: 0; }
+    .intro-text h2 { font-family: 'Montserrat', sans-serif; font-size: 1.15rem; font-weight: 800; color: var(--white); margin-bottom: 10px; }
+    .intro-text p { font-size: 0.87rem; color: rgba(255,255,255,0.6); line-height: 1.8; }
+
+    /* ── STRATEGY GRID ── */
+    .strat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 20px; margin-bottom: 40px; }
+    .strat-card {
+      background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px; padding: 24px 28px; position: relative; overflow: hidden;
+      transition: border-color .2s, background .2s;
+    }
+    .strat-card:hover { border-color: rgba(200,160,0,0.3); background: rgba(255,255,255,0.05); }
+    .strat-card::before { content: ''; position: absolute; top: 0; left: 0; width: 3px; height: 100%; }
+    .strat-card.gold::before   { background: var(--gold); }
+    .strat-card.cyan::before   { background: var(--cyan); }
+    .strat-card.blue::before   { background: var(--blue); }
+    .strat-card.green::before  { background: var(--green); }
+    .strat-card.purple::before { background: #b080ff; }
+    .strat-card.red::before    { background: #ff6060; }
+    .strat-label { display: inline-flex; align-items: center; gap: 6px; font-size: 0.65rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 3px 10px; border-radius: 20px; margin-bottom: 12px; }
+    .strat-label.lbl-gold   { background: rgba(200,160,0,0.15); color: #e8c840; border: 1px solid rgba(200,160,0,0.25); }
+    .strat-label.lbl-cyan   { background: rgba(0,229,255,0.1); color: var(--cyan); border: 1px solid rgba(0,229,255,0.2); }
+    .strat-label.lbl-blue   { background: rgba(77,159,255,0.1); color: #80b8ff; border: 1px solid rgba(77,159,255,0.2); }
+    .strat-label.lbl-green  { background: rgba(0,229,160,0.1); color: var(--green); border: 1px solid rgba(0,229,160,0.2); }
+    .strat-label.lbl-purple { background: rgba(176,128,255,0.1); color: #c8a0ff; border: 1px solid rgba(176,128,255,0.2); }
+    .strat-label.lbl-red    { background: rgba(255,96,96,0.1); color: #ff9090; border: 1px solid rgba(255,96,96,0.2); }
+    .strat-h3 { font-family: 'Montserrat', sans-serif; font-size: 1.05rem; font-weight: 800; color: var(--white); margin-bottom: 10px; }
+    .strat-p { font-size: 0.84rem; color: rgba(255,255,255,0.58); line-height: 1.8; margin-bottom: 10px; }
+    .strat-p:last-child { margin-bottom: 0; }
+    .strat-example {
+      background: rgba(0,0,0,0.25); border-radius: 8px; padding: 12px 16px; margin-top: 12px;
+      font-size: 0.78rem; color: rgba(255,255,255,0.45); line-height: 1.7; border-left: 2px solid rgba(255,255,255,0.1);
+    }
+    .strat-example strong { color: rgba(255,255,255,0.7); }
+    .strat-pros-cons { display: flex; gap: 16px; margin-top: 14px; flex-wrap: wrap; }
+    .pro, .con { font-size: 0.75rem; padding: 4px 10px; border-radius: 6px; font-weight: 600; }
+    .pro { background: rgba(0,229,160,0.1); color: var(--green); border: 1px solid rgba(0,229,160,0.2); }
+    .con { background: rgba(255,96,96,0.08); color: #ff9090; border: 1px solid rgba(255,96,96,0.15); }
+
+    /* ── RULE TABLE ── */
+    .rules-wrap { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; overflow: hidden; margin-bottom: 40px; }
+    .rules-title { padding: 20px 28px 16px; border-bottom: 1px solid rgba(255,255,255,0.07); }
+    .rules-title h2 { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 800; }
+    .rules-title p  { font-size: 0.8rem; color: rgba(255,255,255,0.4); margin-top: 4px; }
+    .rules-row { display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .rules-row.header { background: var(--navy3); font-size: 0.7rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.5); }
+    .rules-row:last-child { border-bottom: none; }
+    .rules-cell { padding: 14px 20px; font-size: 0.84rem; color: rgba(255,255,255,0.65); }
+    .rules-cell strong { color: var(--white); font-weight: 600; }
+    .payout-gold  { color: var(--gold); font-weight: 700; }
+    .payout-cyan  { color: var(--cyan); font-weight: 700; }
+    .payout-green { color: var(--green); font-weight: 700; }
+
+    /* ── TIPS ── */
+    .tips-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-bottom: 40px; }
+    .tip-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07); border-radius: 10px; padding: 20px 22px; display: flex; gap: 14px; align-items: flex-start; }
+    .tip-icon { font-size: 1.6rem; flex-shrink: 0; margin-top: 2px; }
+    .tip-h4 { font-family: 'Montserrat', sans-serif; font-size: 0.88rem; font-weight: 700; color: var(--white); margin-bottom: 6px; }
+    .tip-p  { font-size: 0.78rem; color: rgba(255,255,255,0.5); line-height: 1.7; }
+
+    /* ── DESC BLOCKS ── */
+    .desc-section { margin-bottom: 40px; border-radius: var(--r); background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07); overflow: hidden; position: relative; }
+    .desc-section::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--gold), var(--cyan), transparent); }
+    .desc-block { padding: 28px 36px; }
+    .desc-divider { height: 1px; background: rgba(255,255,255,0.06); margin: 0 36px; }
+    .desc-h2 { font-family: 'Montserrat', sans-serif; font-size: 1.15rem; font-weight: 800; color: var(--white); margin-bottom: 12px; }
+    .desc-h3 { font-family: 'Montserrat', sans-serif; font-size: 1rem; font-weight: 700; color: var(--white); margin-bottom: 10px; }
+    .desc-p { font-size: 0.87rem; color: rgba(255,255,255,0.6); line-height: 1.8; margin-bottom: 10px; }
+    .desc-p:last-child { margin-bottom: 0; }
+
+    /* ── CTA ── */
+    .cta-block {
+      background: linear-gradient(135deg, rgba(200,160,0,0.1), rgba(0,229,255,0.06));
+      border: 1px solid rgba(200,160,0,0.3); border-radius: 14px;
+      padding: 32px 36px; margin-bottom: 32px; text-align: center;
+    }
+    .cta-block h2 { font-family: 'Montserrat', sans-serif; font-size: 1.3rem; font-weight: 800; color: var(--white); margin-bottom: 8px; }
+    .cta-block p  { font-size: 0.87rem; color: rgba(255,255,255,0.5); line-height: 1.7; }
+
+    /* ── TABLE ── */
+    .table-wrap { border-radius: var(--r); overflow: hidden; border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 0 40px rgba(0,229,255,0.06); }
+    .tbl-head { display: grid; grid-template-columns: 280px 1fr 2fr 160px; background: var(--navy3); border-bottom: 2px solid rgba(0,229,255,0.2); padding: 0 24px; }
+    .th { padding: 16px 12px; font-size: 0.72rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,0.9); display: flex; align-items: center; }
+    .th.c { justify-content: center; }
+    .tbl-row { display: grid; grid-template-columns: 280px 1fr 2fr 160px; padding: 0 24px; border-bottom: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.04); transition: background .18s; align-items: center; min-height: 140px; }
+    .tbl-row:last-child { border-bottom: none; }
+    .tbl-row:hover { background: rgba(0,229,255,0.08); }
+    .tbl-row:nth-child(even) { background: rgba(255,255,255,0.02); }
+    .tbl-row:nth-child(even):hover { background: rgba(0,229,255,0.08); }
+    .td-brand { padding: 16px 12px; display: flex; align-items: center; position: relative; }
+    .brand-img-wrap { width: 220px; height: 110px; border-radius: 8px; background: #fff; border: 1px solid rgba(255,255,255,0.15); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; flex-shrink: 0; box-shadow: 0 2px 12px rgba(0,0,0,0.2); }
+    .brand-logo-img { max-width: 160px; max-height: 65px; object-fit: contain; }
+    .brand-placeholder { font-family: 'Montserrat', sans-serif; font-size: 1.3rem; font-weight: 800; color: #1c2033; text-align: center; padding: 8px; }
+    .rank-badge { position: absolute; top: 8px; left: 8px; width: 28px; height: 28px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 0.72rem; font-weight: 800; color: var(--white); z-index: 2; }
+    .rank-1 { background: #d4a700; } .rank-2 { background: #8a9db5; } .rank-3 { background: #a0714a; } .rank-n { background: rgba(0,0,0,0.5); }
+    .td-stars { padding: 16px 12px; display: flex; align-items: center; justify-content: center; }
+    .stars-col { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+    .stars { display: flex; gap: 3px; }
+    .star { font-size: 1.1rem; }
+    .star.full { color: var(--star); } .star.half { color: var(--star); opacity: 0.5; } .star.empty { color: rgba(255,255,255,0.15); }
+    .score-num { font-size: 0.75rem; font-weight: 600; color: rgba(255,255,255,0.5); }
+    .td-promo { padding: 16px 20px; }
+    .promo-text { font-size: 0.95rem; font-weight: 700; color: var(--white); text-transform: uppercase; letter-spacing: 0.3px; line-height: 1.5; text-decoration: underline; text-decoration-color: rgba(255,255,255,0.4); text-underline-offset: 3px; }
+    .promo-sub { font-size: 0.78rem; color: rgba(255,255,255,0.65); margin-top: 8px; line-height: 1.5; }
+    .promo-tag { display: inline-flex; align-items: center; gap: 5px; margin-top: 10px; padding: 4px 10px; border-radius: 5px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.5px; background: rgba(0,200,224,0.12); border: 1px solid rgba(0,200,224,0.25); color: var(--cyan); }
+    .td-cta { padding: 16px 12px; display: flex; align-items: center; justify-content: center; }
+    .cta-btn { display: inline-block; padding: 12px 28px; border-radius: 7px; background: var(--cyan); color: #0a1020; font-family: 'Montserrat', sans-serif; font-size: 0.82rem; font-weight: 800; text-decoration: none; letter-spacing: 0.5px; text-transform: uppercase; transition: background .2s, transform .15s, box-shadow .2s; white-space: nowrap; text-align: center; box-shadow: 0 4px 20px rgba(0,229,255,0.35); }
+    .cta-btn:hover { background: #33eeff; transform: translateY(-1px); box-shadow: 0 6px 28px rgba(0,229,255,0.5); }
+
+    /* ── FOOTER ── */
+    footer { background: var(--navy2); border-top: 1px solid rgba(255,255,255,0.06); padding: 40px 48px 24px; }
+    .footer-inner { max-width: 1300px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 32px; padding-bottom: 28px; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .f-brand .f-logo { display: flex; align-items: center; margin-bottom: 10px; }
+    .f-desc { font-size: 0.78rem; color: rgba(255,255,255,0.35); line-height: 1.7; max-width: 260px; }
+    .f-col h6 { font-size: 0.65rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-bottom: 14px; }
+    .f-col ul { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+    .f-col a { font-size: 0.8rem; color: rgba(255,255,255,0.4); text-decoration: none; transition: color .2s; }
+    .f-col a:hover { color: var(--cyan); }
+    .footer-bottom { max-width: 1300px; margin: 20px auto 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    .footer-bottom p { font-size: 0.7rem; color: rgba(255,255,255,0.25); }
+    .adm-row { display: flex; gap: 6px; }
+    .adm-chip { font-size: 0.62rem; font-weight: 700; padding: 3px 9px; border-radius: 5px; border: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.3); letter-spacing: 0.5px; }
+    .warning { max-width: 1300px; margin: 16px auto 0; font-size: 0.68rem; color: rgba(255,255,255,0.2); line-height: 1.6; text-align: center; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.05); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1100px) { .tbl-head, .tbl-row { grid-template-columns: 220px 1fr 2fr 140px; } .brand-img-wrap { width: 180px; } }
+    @media (max-width: 900px) {
+      .header-top { padding: 10px 20px; } .nav-top { display: none; } .hamburger { display: flex; }
+      .breadcrumb { padding: 12px 20px 0; } main { padding: 16px 20px 48px; }
+      .tbl-head { display: none; }
+      .tbl-row { grid-template-columns: 1fr 1fr; grid-template-rows: auto auto auto; min-height: unset; padding: 20px; gap: 16px; }
+      .td-brand { grid-column: 1 / -1; padding: 0; } .brand-img-wrap { width: 100%; height: 100px; }
+      .td-stars { grid-column: 1; padding: 0; justify-content: flex-start; } .td-cta { grid-column: 2; padding: 0; } .td-promo { grid-column: 1 / -1; padding: 0; }
+      footer { padding: 32px 20px 20px; } .footer-inner { flex-direction: column; } .footer-bottom { flex-direction: column; align-items: flex-start; }
+      .strat-grid { grid-template-columns: 1fr; }
+      .top-row { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 480px) { .tbl-row { grid-template-columns: 1fr; } .td-stars, .td-cta { grid-column: 1; } .cta-btn { width: 100%; } .rules-row { grid-template-columns: 1fr 1fr; } .rules-row .rules-cell:last-child { grid-column: 1 / -1; } }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-top">
+    <a href="index.html" class="logo-wrap" style="text-decoration:none;">
+      <svg class="logo-svg" viewBox="0 0 130 60" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 4 C8 4, 40 8, 40 30 C40 52, 8 56, 8 56 Z" fill="#1a4fa0"/>
+        <path d="M8 4 C8 4, 40 8, 40 30 C40 52, 8 56, 8 56 L8 4Z" fill="#1e5cb8"/>
+        <rect x="6" y="2" width="3" height="56" rx="1.5" fill="#0d3080"/>
+        <text x="46" y="28" font-family="Montserrat,sans-serif" font-weight="800" font-size="16" fill="#1a3a6e">Bonus</text>
+        <text x="46" y="46" font-family="Montserrat,sans-serif" font-weight="800" font-size="18" fill="#c8b400">FLAG</text>
+        <text x="46" y="57" font-family="Inter,sans-serif" font-weight="500" font-size="7" fill="#8899bb" letter-spacing="1">THE BEST BONUS</text>
+      </svg>
+    </a>
+    <nav class="nav-top">
+      <a href="index.html">Home</a>
+      <div class="drop-wrap">
+        <button class="drop-btn">Bonus Casino <span class="chevron">▾</span></button>
+        <div class="drop-menu">
+          <a href="bonus-benvenuto.html">Bonus Benvenuto</a>
+          <a href="bonus-senza-deposito.html">Senza Deposito</a>
+        </div>
+      </div>
+      <div class="drop-wrap">
+        <button class="drop-btn">Slot For Fun <span class="chevron">▾</span></button>
+        <div class="drop-menu">
+          <a href="slot-gratis.html">Slot Gratis</a>
+        </div>
+      </div>
+      <a href="casino-live.html">Casino Live</a>
+      <a href="roulette-for-fun.html">Roulette For Fun</a>
+      <a href="strategie-baccarat.html" class="active">Baccarat</a>
+      <a href="cavalli.html">Cavalli</a>
+    </nav>
+    <button class="hamburger" id="ham" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="bonus-benvenuto.html">Bonus Benvenuto</a>
+    <a href="bonus-senza-deposito.html">Senza Deposito</a>
+    <a href="slot-gratis.html">Slot For Fun</a>
+    <a href="casino-live.html">Casino Live</a>
+    <a href="roulette-for-fun.html">Roulette For Fun</a>
+    <a href="strategie-baccarat.html">Baccarat</a>
+    <a href="cavalli.html">Cavalli</a>
+  </div>
+</header>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  <a href="index.html">Home</a><span>›</span><span>Strategie Baccarat</span>
+</div>
+
+<!-- MAIN -->
+<main>
+
+  <!-- TITLE + CALENDAR -->
+  <div class="top-row">
+    <div class="page-title">
+      <h1>Strategie <span>Baccarat</span></h1>
+      <p>Guida completa alle strategie di gioco — dal Chemin de Fer al Punto Banco online</p>
+    </div>
+    <div class="cal-box">
+      <div class="cal-month" id="cal-month"></div>
+      <div class="cal-day"   id="cal-day"></div>
+      <div class="cal-week"  id="cal-week"></div>
+      <div class="cal-year"  id="cal-year"></div>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <div class="intro-card">
+    <div class="intro-icon">🃏</div>
+    <div class="intro-text">
+      <h2>Cos'è il Baccarat e perché studiare le strategie</h2>
+      <p>Il baccarat è uno dei giochi da casinò con il house edge più basso in assoluto: puntando sul Banco si scende all'<strong>1,06%</strong>, puntando sul Giocatore all'<strong>1,24%</strong>. Questo lo rende uno dei giochi più favorevoli per il giocatore. Nessuna strategia può garantire vincite certe — il baccarat rimane un gioco d'azzardo — ma conoscere le percentuali e gestire il bankroll ti permette di giocare a lungo riducendo le perdite e massimizzando il divertimento.</p>
+    </div>
+  </div>
+
+  <!-- REGOLE BASE / PAGAMENTI -->
+  <div class="rules-wrap">
+    <div class="rules-title">
+      <h2>Pagamenti e probabilità — Punto Banco</h2>
+      <p>La versione standard che trovi in tutti i casino online italiani ADM</p>
+    </div>
+    <div class="rules-row header">
+      <div class="rules-cell">Puntata</div>
+      <div class="rules-cell">Pagamento</div>
+      <div class="rules-cell">House Edge</div>
+    </div>
+    <div class="rules-row">
+      <div class="rules-cell"><strong>Banco (Banker)</strong></div>
+      <div class="rules-cell payout-gold">1:1 (meno 5% commissione)</div>
+      <div class="rules-cell">1,06%</div>
+    </div>
+    <div class="rules-row">
+      <div class="rules-cell"><strong>Giocatore (Player)</strong></div>
+      <div class="rules-cell payout-cyan">1:1</div>
+      <div class="rules-cell">1,24%</div>
+    </div>
+    <div class="rules-row">
+      <div class="rules-cell"><strong>Pareggio (Tie)</strong></div>
+      <div class="rules-cell payout-green">8:1</div>
+      <div class="rules-cell" style="color:#ff9090;">14,36%</div>
+    </div>
+  </div>
+
+  <!-- STRATEGIE -->
+  <h2 style="font-family:'Montserrat',sans-serif;font-size:1.25rem;font-weight:800;margin-bottom:20px;">Le strategie più usate</h2>
+  <div class="strat-grid">
+
+    <div class="strat-card gold">
+      <div class="strat-label lbl-gold">⭐ Più popolare</div>
+      <h3 class="strat-h3">Martingale</h3>
+      <p class="strat-p">Dopo ogni perdita raddoppi la puntata, così una singola vincita recupera tutte le perdite precedenti e genera un profitto pari alla puntata iniziale.</p>
+      <div class="strat-example"><strong>Esempio:</strong> Punti €10 → perdi → punti €20 → perdi → punti €40 → vinci → guadagno netto +€10.</div>
+      <div class="strat-pros-cons">
+        <span class="pro">✓ Recupero rapido</span>
+        <span class="con">✗ Richiede bankroll enorme</span>
+        <span class="con">✗ Rischio tablelimit</span>
+      </div>
+    </div>
+
+    <div class="strat-card cyan">
+      <div class="strat-label lbl-cyan">📐 Progressiva positiva</div>
+      <h3 class="strat-h3">Paroli (Anti-Martingale)</h3>
+      <p class="strat-p">L'opposto del Martingale: raddoppi la puntata dopo ogni <em>vincita</em> per tre mani consecutive, poi torni alla puntata base. Sfrutti le serie fortunate limitando le perdite.</p>
+      <div class="strat-example"><strong>Esempio:</strong> €10 vinci → €20 vinci → €40 vinci → torna a €10. Guadagno serie: +€70.</div>
+      <div class="strat-pros-cons">
+        <span class="pro">✓ Rischio controllato</span>
+        <span class="pro">✓ Sfrutta streak</span>
+        <span class="con">✗ Profitti limitati</span>
+      </div>
+    </div>
+
+    <div class="strat-card blue">
+      <div class="strat-label lbl-blue">🔢 Sequenza matematica</div>
+      <h3 class="strat-h3">Fibonacci</h3>
+      <p class="strat-p">Le puntate seguono la sequenza di Fibonacci: 1 – 1 – 2 – 3 – 5 – 8 – 13 – 21… Dopo una perdita avanzi di un passo, dopo una vincita torni indietro di due.</p>
+      <div class="strat-example"><strong>Sequenza:</strong> 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89… Moltiplicata per la tua unità base (es. €5).</div>
+      <div class="strat-pros-cons">
+        <span class="pro">✓ Progressione lenta</span>
+        <span class="pro">✓ Meno aggressiva</span>
+        <span class="con">✗ Recupero più lento</span>
+      </div>
+    </div>
+
+    <div class="strat-card green">
+      <div class="strat-label lbl-green">⚖️ Equilibrata</div>
+      <h3 class="strat-h3">D'Alembert</h3>
+      <p class="strat-p">Aumenti di un'unità dopo ogni perdita e diminuisci di un'unità dopo ogni vincita. Molto più conservativa del Martingale, ideale per sessioni lunghe.</p>
+      <div class="strat-example"><strong>Esempio (unità €10):</strong> Perdi €10 → punti €20 → perdi → punti €30 → vinci → punti €20 → vinci → punti €10.</div>
+      <div class="strat-pros-cons">
+        <span class="pro">✓ Progressione lenta</span>
+        <span class="pro">✓ Bankroll stabile</span>
+        <span class="con">✗ Recupero lento</span>
+      </div>
+    </div>
+
+    <div class="strat-card purple">
+      <div class="strat-label lbl-purple">🔄 Sistema a cicli</div>
+      <h3 class="strat-h3">1-3-2-6</h3>
+      <p class="strat-p">Puntate la sequenza 1–3–2–6 unità per quattro mani consecutive. Se perdi in qualsiasi punto torni a 1. Se completi il ciclo hai guadagnato 12 unità nette.</p>
+      <div class="strat-example"><strong>Con unità €10:</strong> €10 → €30 → €20 → €60. Se vinci tutte e 4: +€120 netti (12 unità).</div>
+      <div class="strat-pros-cons">
+        <span class="pro">✓ Profitto alto se ciclo completo</span>
+        <span class="con">✗ Raro completare 4 vincite</span>
+      </div>
+    </div>
+
+    <div class="strat-card red">
+      <div class="strat-label lbl-red">🎯 Bankroll management</div>
+      <h3 class="strat-h3">Flat Betting</h3>
+      <p class="strat-p">Punti sempre lo stesso importo su Banco, indipendentemente dai risultati. Nessuna progressione. È statisticamente la strategia che minimizza la varianza e preserva il bankroll più a lungo.</p>
+      <div class="strat-example"><strong>Consiglio:</strong> Punta sempre su Banco (house edge 1,06%). Evita il Tie a tutti i costi (14,36% house edge).</div>
+      <div class="strat-pros-cons">
+        <span class="pro">✓ Massima longevità</span>
+        <span class="pro">✓ Nessun rischio esplosione</span>
+        <span class="con">✗ Profitti lenti</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- TIPS -->
+  <h2 style="font-family:'Montserrat',sans-serif;font-size:1.25rem;font-weight:800;margin-bottom:20px;">Consigli pratici per il baccarat online</h2>
+  <div class="tips-grid">
+    <div class="tip-card">
+      <div class="tip-icon">🏦</div>
+      <div>
+        <div class="tip-h4">Punta sempre sul Banco</div>
+        <div class="tip-p">La puntata Banco ha il house edge più basso (1,06%). Nonostante la commissione del 5%, rimane statisticamente la scelta migliore sul lungo periodo.</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🚫</div>
+      <div>
+        <div class="tip-h4">Evita il Pareggio</div>
+        <div class="tip-p">La puntata Tie paga 8:1 ma ha un house edge del 14,36%. È una trappola: sembrano soldi facili, ma è una delle scommesse peggiori del casinò.</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">💰</div>
+      <div>
+        <div class="tip-h4">Gestisci il bankroll</div>
+        <div class="tip-p">Stabilisci un budget prima di iniziare e rispettalo. La regola del 5%: ogni singola puntata non dovrebbe superare il 5% del tuo bankroll totale.</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🎮</div>
+      <div>
+        <div class="tip-h4">Prova gratis prima</div>
+        <div class="tip-p">Molti casino ADM offrono versioni demo del baccarat. Testa la tua strategia senza rischiare soldi reali finché non sei sicuro del sistema.</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">📊</div>
+      <div>
+        <div class="tip-h4">Ignora i pattern</div>
+        <div class="tip-p">Le strade (scorecard) mostrate nei casino live non predicono il futuro. Ogni mano è indipendente — la fallacia dello scommettitore è il tuo peggior nemico.</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🎁</div>
+      <div>
+        <div class="tip-h4">Sfrutta i bonus</div>
+        <div class="tip-p">I bonus di benvenuto dei casino ADM permettono di giocare a baccarat con fondi extra. Leggi sempre i requisiti di rollover prima di accettare.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHEMIN DE FER VS PUNTO BANCO -->
+  <div class="desc-section">
+    <div class="desc-block">
+      <h2 class="desc-h2">Chemin de Fer vs Punto Banco</h2>
+      <p class="desc-p">Il <strong>Chemin de Fer</strong> ("ferrovia" in francese) è la versione originale del baccarat, nata nelle sale da gioco aristocratiche francesi nel XIX secolo. I giocatori si sfidano tra loro: il ruolo del banco ruota attorno al tavolo, il giocatore banco può scegliere se pescare una terza carta, e tutti gli altri possono puntare contro il banco. È un gioco con un elemento di decisione strategica reale.</p>
+      <p class="desc-p">Il <strong>Punto Banco</strong> è la versione semplificata che trovi in tutti i casino online italiani ADM. Non esiste alcuna decisione da prendere: le regole di pesca della terza carta sono fisse e automatiche. Puoi solo scegliere su chi puntare (Banco, Giocatore o Pareggio) e il dealer esegue tutto automaticamente.</p>
+      <p class="desc-p">Nei casino online italiani trovi esclusivamente Punto Banco, anche nelle versioni live di Evolution Gaming e Pragmatic Play Live. Chemin de Fer rimane nei casino fisici di lusso (Montecarlo, Venezia, Saint-Vincent).</p>
+    </div>
+    <div class="desc-divider"></div>
+    <div class="desc-block">
+      <h3 class="desc-h3">Baccarat Live nei Casino Online ADM</h3>
+      <p class="desc-p">Il baccarat live è probabilmente la versione più popolare tra i giocatori italiani esperti. Studi reali con dealer in carne e ossa, telecamere HD, e la possibilità di interagire in chat. I provider principali in Italia sono <strong>Evolution Gaming</strong> (con varianti come Speed Baccarat, Lightning Baccarat, No Commission Baccarat) e <strong>Pragmatic Play Live</strong>.</p>
+      <p class="desc-p">Il <strong>Lightning Baccarat</strong> di Evolution è una variante popolare che aggiunge moltiplicatori casuali (5x, 8x, 15x, 20x, 25x) su alcuni valori delle carte, aumentando il potenziale di vincita ma con un house edge leggermente più alto.</p>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-block">
+    <h2>Vuoi giocare a Baccarat con soldi veri?</h2>
+    <p>Abbiamo selezionato i migliori casino online ADM con tavoli di baccarat live e demo. Approfitta dei bonus di benvenuto per iniziare a giocare con un vantaggio extra.</p>
+  </div>
+
+  <!-- TABLE -->
+  <div class="table-wrap">
+    <div class="tbl-head">
+      <div class="th">Brand</div>
+      <div class="th c">Voto Utenti</div>
+      <div class="th">Promozione</div>
+      <div class="th c">Accedere</div>
+    </div>
+
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-1">#1</div><img class="brand-logo-img" src="img/betflag.png" alt="BetFlag" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">BetFlag</div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€5.000 CIE / €3.000 SPID</div><div class="promo-sub">Bonus senza deposito con CIE fino a €5.000 oppure con SPID fino a €3.000.</div><div class="promo-tag">⚡ Senza Deposito</div></div>
+      <div class="td-cta"><a href="https://info.betflag.it/promozioni-e-bonus/bonus-senza-deposito/?btag=PV33_DD47457597EF45568B76A028FA1E6A47" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-2">#2</div><img class="brand-logo-img" src="img/888casino.png" alt="888 Casino" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">888 Casino</div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€1.000 + 50€ SPID</div><div class="promo-sub">Bonus benvenuto 100% fino a €1.000 + €50 gratis con SPID per i nuovi iscritti.</div><div class="promo-tag">⚡ €50 gratis con SPID</div></div>
+      <div class="td-cta"><a href="https://www.888casino.it/offerta-speciale/spid/" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-3">#3</div><img class="brand-logo-img" src="img/starcasino.png" alt="StarCasinò" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">StarCasinò</div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€2.000 cashback + 100€ + 50 FS</div><div class="promo-sub">Cashback fino a €2.000 + €100 bonus + 50 Free Spin sul primo deposito.</div></div>
+      <div class="td-cta"><a href="https://offerte.starcasino.it/bonus-benvenuto-casino" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#4</div><img class="brand-logo-img" src="img/starvegas.png" alt="StarVegas" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">StarVegas</div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€7.000 + 1.000 FS</div><div class="promo-sub">Bonus benvenuto 100% fino a €7.000 + 1.000 Free Spin sul primo deposito.</div></div>
+      <div class="td-cta"><a href="https://www.starvegas.it/landing/bonus-slot-benvenuto?hide=true&pid=000065bb0000004000000000&cid=67c0ae545e39ea000128b1bd" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#5</div><img class="brand-logo-img" src="img/admiralbet.png" alt="AdmiralBet" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">AdmiralBet</div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star half">★</span></div><span class="score-num">4.5 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€7.000 + 1.000 FS</div><div class="promo-sub">Bonus benvenuto 100% fino a €7.000 + 1.000 Free Spin sul primo deposito.</div></div>
+      <div class="td-cta"><a href="https://www.admiralbet.it/landing/bonus-benvenuto-slot-book-of-ra?hide=true&pid=671a54d5003a14a63a34937f&cid=67c0aaf85e39ea0001284e14" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#6</div><img class="brand-logo-img" src="img/snai.png" alt="SNAI" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">SNAI</div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€1.000 subito + fino €2.000 ricarica</div><div class="promo-sub">€1.000 bonus benvenuto immediato + bonus sulle ricariche fino a €2.000 totali.</div></div>
+      <div class="td-cta"><a href="https://onlinepartner.snai.it/apigw/api/v1/campaign/host/partner-snai.flutterseatech.it/track?data=ZXNzZWxsZXxDMDAwMDAyMDV8MXw0Nnx8&checksum=4a9014ff6ca7cbf41af2018945032f692396829b&redirect=direct-link-url" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#7</div><img class="brand-logo-img" src="img/lottomatica.png" alt="Lottomatica" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Lottomatica</div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€5.000 Play + €50 Real Bonus</div><div class="promo-sub">€5.000 in Play Bonus + €50 in bonus reale sul primo deposito.</div></div>
+      <div class="td-cta"><a href="https://bonus.lottomatica.it/welcomebonus-casino-affltm/" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#8</div><img class="brand-logo-img" src="img/bwin.png" alt="Bwin" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">Bwin</div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€100 + €3.000 + 200 FS</div><div class="promo-sub">€100 bonus immediato + deposito fino a €3.000 + 200 Free Spin.</div></div>
+      <div class="td-cta"><a href="https://www.bwin.it/it/engage/lan/casino/lp/big-casino/casino?sb=1&wm=5514013" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#9</div><img class="brand-logo-img" src="img/leovegas.png" alt="LeoVegas" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">LeoVegas</div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">100 FS + €1.500 + 200 FS</div><div class="promo-sub">100 Free Spin senza deposito + bonus fino a €1.500 + 200 Free Spin.</div><div class="promo-tag">⚡ 100 FS Senza Deposito</div></div>
+      <div class="td-cta"><a href="https://www.leovegas.it/it-it/megaways?btag=661596_39288120aa4b41ed82269c82ab6e8851&pid=3640748&bid=17513" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+    <div class="tbl-row">
+      <div class="td-brand"><div class="brand-img-wrap"><div class="rank-badge rank-n">#10</div><img class="brand-logo-img" src="img/williamhill.png" alt="William Hill" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="brand-placeholder" style="display:none">William Hill</div></div></div>
+      <div class="td-stars"><div class="stars-col"><div class="stars"><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span></div><span class="score-num">4.0 / 5</span></div></div>
+      <div class="td-promo"><div class="promo-text">€1.000 + 50 FS + 50€ SPID</div><div class="promo-sub">Bonus 100% fino a €1.000 + 50 Free Spin + €50 gratis con SPID.</div><div class="promo-tag">⚡ €50 con SPID</div></div>
+      <div class="td-cta"><a href="https://landing.williamhill.it/casino/welcome-2025?btag=a_211221b_834c_&utm_source=incomeaccess&utm_medium=affiliates&utm_campaign=834&utm_term=211221&utm_content=1744178&siteid=21122" class="cta-btn" target="_blank" rel="noopener">Sito Web</a></div>
+    </div>
+
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="f-brand">
+      <div class="f-logo">
+        <svg width="100" height="46" viewBox="0 0 130 60" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 4 C8 4, 40 8, 40 30 C40 52, 8 56, 8 56 Z" fill="#1a4fa0"/>
+          <rect x="6" y="2" width="3" height="56" rx="1.5" fill="#0d3080"/>
+          <text x="46" y="28" font-family="Montserrat,sans-serif" font-weight="800" font-size="16" fill="#ffffff">Bonus</text>
+          <text x="46" y="46" font-family="Montserrat,sans-serif" font-weight="800" font-size="18" fill="#c8b400">FLAG</text>
+          <text x="46" y="57" font-family="Inter,sans-serif" font-weight="500" font-size="7" fill="#8899bb" letter-spacing="1">THE BEST BONUS</text>
+        </svg>
+      </div>
+      <p class="f-desc">Confronto indipendente dei migliori bonus casino e scommesse in Italia. Piattaforme ADM certificate.</p>
+    </div>
+    <div class="f-col">
+      <h6>Sezioni</h6>
+      <ul>
+        <li><a href="bonus-benvenuto.html">Bonus Benvenuto</a></li>
+        <li><a href="bonus-senza-deposito.html">Senza Deposito</a></li>
+        <li><a href="roulette-for-fun.html">Roulette For Fun</a></li>
+        <li><a href="strategie-baccarat.html">Strategie Baccarat</a></li>
+        <li><a href="casino-live.html">Casino Live</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h6>Legale</h6>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookie.html">Cookie Policy</a></li>
+        <li><a href="termini.html">Termini d'Uso</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 BonusFlag.it — Il gioco è vietato ai minori di 18 anni.</p>
+    <div class="adm-row"><span class="adm-chip">ADM</span><span class="adm-chip">18+</span><span class="adm-chip">Gioco Responsabile</span></div>
+  </div>
+  <p class="warning">Il gioco è vietato ai minori di 18 anni e può causare dipendenza patologica. Per assistenza chiama il Numero Verde gratuito <strong>800 558 822</strong>. BonusFlag.it fornisce esclusivamente confronti informativi tra operatori autorizzati ADM e non gestisce gioco d'azzardo diretto.</p>
+</footer>
+
+<script>
+(function(){
+  var M=['Gennaio','Febbraio','Marzo','Aprile','Maggio','Giugno','Luglio','Agosto','Settembre','Ottobre','Novembre','Dicembre'];
+  var D=['Domenica','Lunedì','Martedì','Mercoledì','Giovedì','Venerdì','Sabato'];
+  var n=new Date();
+  document.getElementById('cal-month').textContent=M[n.getMonth()];
+  document.getElementById('cal-day').textContent=n.getDate();
+  document.getElementById('cal-week').textContent=D[n.getDay()];
+  document.getElementById('cal-year').textContent=n.getFullYear();
+})();
+
+function toggleMenu(){
+  document.getElementById('ham').classList.toggle('open');
+  document.getElementById('mobileNav').classList.toggle('open');
+}
+</script>
+</body>
+</html>
