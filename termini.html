@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Termini e Condizioni | BonusFlag.it</title>
+  <meta name="description" content="Termini e Condizioni di utilizzo di BonusFlag.it, gestito da Esselle SRLS. Informazioni legali, privacy e responsabilità."/>
+  <link rel="icon" href="img/bonusflag-logo.png" type="image/png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --navy:#1c2033; --navy2:#161928; --navy3:#232840;
+      --cyan:#00e5ff; --cyan2:#00b8d4; --blue:#4d9fff;
+      --white:#ffffff; --star:#f5a623; --green:#00e5a0;
+      --gold:#c8a000; --r:10px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    html{scroll-behavior:smooth;}
+    body{font-family:'Inter',sans-serif;background:var(--navy);color:var(--white);overflow-x:hidden;}
+
+    header{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:100;}
+    .header-top{display:flex;align-items:center;padding:10px 48px;gap:48px;border-bottom:1px solid #e8edf4;}
+    .logo-wrap{display:flex;align-items:center;flex-shrink:0;}
+    .logo-img{height:46px;width:auto;display:block;}.footer-logo-img{height:34px;width:auto;display:block;}
+    .nav-top{display:flex;align-items:center;gap:0;flex:1;}
+    .nav-top a,.nav-top .drop-btn{font-family:'Montserrat',sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.8px;text-transform:uppercase;color:#2d3a4e;text-decoration:none;padding:8px 14px;transition:color .2s;white-space:nowrap;background:none;border:none;cursor:pointer;display:flex;align-items:center;gap:5px;}
+    .nav-top a:hover,.nav-top .drop-btn:hover{color:var(--cyan2);}
+    .drop-wrap{position:relative;}
+    .drop-menu{display:none;position:absolute;top:100%;left:0;background:#fff;border:1px solid #e2e8f0;border-radius:var(--r);min-width:200px;box-shadow:0 8px 32px rgba(0,0,0,0.1);z-index:200;padding:6px 0;}
+    .drop-wrap:hover .drop-menu{display:block;}
+    .drop-menu a{display:block;padding:9px 18px;font-size:0.8rem;font-weight:500;color:#2d3a4e;text-decoration:none;transition:background .15s,color .15s;font-family:'Inter',sans-serif;letter-spacing:0;text-transform:none;}
+    .drop-menu a:hover{background:#f4f8ff;color:var(--cyan2);}
+    .chevron{font-size:0.6rem;}
+    .hamburger{display:none;margin-left:auto;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:4px;}
+    .hamburger span{display:block;width:22px;height:2px;background:#2d3a4e;border-radius:2px;transition:all .3s;}
+    .hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+    .hamburger.open span:nth-child(2){opacity:0;}
+    .hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+    .mobile-nav{display:none;flex-direction:column;background:#fff;border-top:1px solid #e2e8f0;padding:12px 24px;}
+    .mobile-nav.open{display:flex;}
+    .mobile-nav a{color:#2d3a4e;text-decoration:none;font-size:0.88rem;font-weight:600;padding:10px 0;border-bottom:1px solid #eef2f7;font-family:'Montserrat',sans-serif;text-transform:uppercase;letter-spacing:0.5px;}
+    .mobile-nav a:hover{color:var(--cyan2);}
+
+    .breadcrumb{max-width:900px;margin:0 auto;padding:14px 48px 0;display:flex;align-items:center;gap:7px;font-size:0.74rem;color:rgba(255,255,255,0.3);}
+    .breadcrumb a{color:rgba(255,255,255,0.4);text-decoration:none;transition:color .2s;}
+    .breadcrumb a:hover{color:var(--cyan);}
+    .breadcrumb span{color:rgba(255,255,255,0.55);}
+
+    main{padding:28px 48px 72px;max-width:900px;margin:0 auto;}
+
+    .legal-header{margin-bottom:36px;}
+    .legal-header h1{font-family:'Montserrat',sans-serif;font-size:1.6rem;font-weight:800;color:var(--white);margin-bottom:8px;}
+    .legal-header .update{font-size:0.78rem;color:rgba(255,255,255,0.3);}
+
+    .legal-body{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:14px;overflow:hidden;position:relative;}
+    .legal-body::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--cyan),var(--blue),transparent);}
+
+    .art-block{padding:28px 36px;border-bottom:1px solid rgba(255,255,255,0.06);}
+    .art-block:last-child{border-bottom:none;}
+    .art-num{font-size:0.65rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--cyan);margin-bottom:6px;}
+    .art-title{font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:var(--white);margin-bottom:12px;}
+    .art-body{font-size:0.87rem;color:rgba(255,255,255,0.6);line-height:1.85;}
+    .art-body a{color:var(--cyan);text-decoration:none;}
+    .art-body a:hover{text-decoration:underline;}
+
+    .legal-contact{margin-top:32px;background:rgba(0,229,255,0.05);border:1px solid rgba(0,229,255,0.2);border-radius:12px;padding:22px 28px;font-size:0.85rem;color:rgba(255,255,255,0.55);line-height:1.7;}
+    .legal-contact strong{color:var(--white);}
+    .legal-contact a{color:var(--cyan);text-decoration:none;}
+    .legal-contact a:hover{text-decoration:underline;}
+
+    footer{background:var(--navy2);border-top:1px solid rgba(255,255,255,0.06);padding:40px 48px 24px;}
+    .footer-inner{max-width:1300px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:32px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,0.06);}
+    .f-brand .f-logo{display:flex;align-items:center;margin-bottom:10px;}
+    .f-desc{font-size:0.78rem;color:rgba(255,255,255,0.35);line-height:1.7;max-width:260px;}
+    .f-col h6{font-size:0.65rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:14px;}
+    .f-col ul{list-style:none;display:flex;flex-direction:column;gap:9px;}
+    .f-col a{font-size:0.8rem;color:rgba(255,255,255,0.4);text-decoration:none;transition:color .2s;}
+    .f-col a:hover{color:var(--cyan);}
+    .footer-bottom{max-width:1300px;margin:20px auto 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+    .footer-bottom p{font-size:0.7rem;color:rgba(255,255,255,0.25);}
+    .adm-row{display:flex;gap:6px;}
+    .adm-chip{font-size:0.62rem;font-weight:700;padding:3px 9px;border-radius:5px;border:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.3);letter-spacing:0.5px;}
+    .warning{max-width:1300px;margin:16px auto 0;font-size:0.68rem;color:rgba(255,255,255,0.2);line-height:1.6;text-align:center;padding-top:16px;border-top:1px solid rgba(255,255,255,0.05);}
+
+    @media(max-width:900px){
+      .header-top{padding:10px 20px;}.nav-top{display:none;}.hamburger{display:flex;}
+      .breadcrumb{padding:12px 20px 0;}main{padding:16px 20px 48px;}
+      .art-block{padding:22px 20px;}
+      footer{padding:32px 20px 20px;}.footer-inner{flex-direction:column;}.footer-bottom{flex-direction:column;align-items:flex-start;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <a href="index.html" class="logo-wrap" style="text-decoration:none;">
+      <img src="img/bonusflag-logo.png" alt="BonusFlag – The Best Bonus" class="logo-img"/>
+    </a>
+    <nav class="nav-top">
+      <a href="index.html">Home</a>
+      <div class="drop-wrap">
+        <button class="drop-btn">Bonus Casino <span class="chevron">▾</span></button>
+        <div class="drop-menu">
+          <a href="bonus-benvenuto.html">Bonus Benvenuto</a>
+          <a href="bonus-senza-deposito.html">Senza Deposito</a>
+        </div>
+      </div>
+      <a href="roulette-for-fun.html">Roulette For Fun</a>
+      <a href="strategie-baccarat.html">Baccarat</a>
+      <a href="craps.html">Craps</a>
+      <a href="keno.html">Keno</a>
+      <a href="blackjack.html">Blackjack</a>
+    </nav>
+    <button class="hamburger" id="ham" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="bonus-benvenuto.html">Bonus Benvenuto</a>
+    <a href="bonus-senza-deposito.html">Senza Deposito</a>
+    <a href="roulette-for-fun.html">Roulette For Fun</a>
+    <a href="strategie-baccarat.html">Baccarat</a>
+    <a href="craps.html">Craps</a>
+    <a href="keno.html">Keno</a>
+    <a href="blackjack.html">Blackjack</a>
+  </div>
+</header>
+
+<div class="breadcrumb">
+  <a href="index.html">Home</a><span>›</span><span>Termini e Condizioni</span>
+</div>
+
+<main>
+
+  <div class="legal-header">
+    <h1>Termini e Condizioni</h1>
+    <p class="update">Ultimo aggiornamento: 10/03/2025</p>
+  </div>
+
+  <div class="legal-body">
+
+    <div class="art-block">
+      <div class="art-num">Articolo 1</div>
+      <div class="art-title">Informazioni Generali</div>
+      <p class="art-body">Questo sito web è gestito da <strong>Esselle SRLS</strong>, con sede legale in Via Miliscola 342, 80078 Pozzuoli (NA), Italia, P.IVA IT02842530590.</p>
+    </div>
+
+    <div class="art-block">
+      <div class="art-num">Articolo 2</div>
+      <div class="art-title">Registrazione e Account</div>
+      <p class="art-body">Per accedere a determinati servizi e promozioni, gli utenti possono registrarsi fornendo nome, cognome, email, telefono, e facoltativamente data e luogo di nascita. L'utente è responsabile della correttezza dei dati forniti.</p>
+    </div>
+
+    <div class="art-block">
+      <div class="art-num">Articolo 3</div>
+      <div class="art-title">Privacy e Protezione dei Dati</div>
+      <p class="art-body">Esselle raccoglie e tratta i dati personali in conformità al Regolamento Generale sulla Protezione dei Dati (GDPR – Regolamento UE 2016/679). Maggiori dettagli sono disponibili nella nostra <a href="privacy.html">Privacy Policy</a>.</p>
+    </div>
+
+    <div class="art-block">
+      <div class="art-num">Articolo 4</div>
+      <div class="art-title">Responsabilità dell'Utente</div>
+      <p class="art-body">L'utente si impegna a non utilizzare il sito per scopi illeciti o che possano danneggiare Esselle o terzi.</p>
+    </div>
+
+    <div class="art-block">
+      <div class="art-num">Articolo 5</div>
+      <div class="art-title">Modifiche ai Termini e Condizioni</div>
+      <p class="art-body">Esselle si riserva il diritto di modificare i presenti Termini e Condizioni in qualsiasi momento. Le modifiche saranno pubblicate sul sito e avranno effetto immediato.</p>
+    </div>
+
+    <div class="art-block">
+      <div class="art-num">Articolo 6</div>
+      <div class="art-title">Legge Applicabile e Foro Competente</div>
+      <p class="art-body">I presenti Termini e Condizioni sono regolati dalla legge italiana. Eventuali controversie saranno di competenza esclusiva del Tribunale di Napoli.</p>
+    </div>
+
+  </div>
+
+  <div class="legal-contact">
+    Per qualsiasi informazione puoi contattarci a <a href="mailto:info@esselle.com">info@esselle.com</a>.
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="f-brand">
+      <div class="f-logo">
+        <img src="img/bonusflag-logo.png" alt="BonusFlag" class="footer-logo-img"/>
+      </div>
+      <p class="f-desc">Confronto indipendente dei migliori bonus casino e scommesse in Italia. Piattaforme ADM certificate.</p>
+    </div>
+    <div class="f-col">
+      <h6>Giochi</h6>
+      <ul>
+        <li><a href="roulette-for-fun.html">Roulette For Fun</a></li>
+        <li><a href="strategie-baccarat.html">Strategie Baccarat</a></li>
+        <li><a href="craps.html">Craps</a></li>
+        <li><a href="keno.html">Keno</a></li>
+        <li><a href="blackjack.html">Blackjack</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h6>Bonus</h6>
+      <ul>
+        <li><a href="bonus-benvenuto.html">Bonus Benvenuto</a></li>
+        <li><a href="bonus-senza-deposito.html">Senza Deposito</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h6>Legale</h6>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookie.html">Cookie Policy</a></li>
+        <li><a href="termini.html">Termini d'Uso</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 BonusFlag.it — Il gioco è vietato ai minori di 18 anni.</p>
+    <div class="adm-row"><span class="adm-chip">ADM</span><span class="adm-chip">18+</span><span class="adm-chip">Gioco Responsabile</span></div>
+  </div>
+  <p class="warning">Il gioco è vietato ai minori di 18 anni e può causare dipendenza patologica. Per assistenza chiama il Numero Verde gratuito <strong>800 558 822</strong>. BonusFlag.it fornisce esclusivamente confronti informativi tra operatori autorizzati ADM e non gestisce gioco d'azzardo diretto.</p>
+</footer>
+
+<script>
+function toggleMenu(){
+  document.getElementById('ham').classList.toggle('open');
+  document.getElementById('mobileNav').classList.toggle('open');
+}
+</script>
+</body>
+</html>
