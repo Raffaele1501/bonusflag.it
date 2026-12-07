@@ -715,7 +715,8 @@ var deck = [];
 var playerHand = [];
 var dealerHand = [];
 var balance = 500;
-var bet = 10;
+var bet = 10;       // base bet, always €10
+var roundBet = 10;  // actual bet for current round (doubles on double down)
 var inGame = false;
 
 function buildDeck() {
@@ -808,13 +809,15 @@ function dealHand() {
   }
   if (deck.length < 52) buildDeck();
   hideResult();
+  roundBet = bet;
   playerHand = [deck.pop(), deck.pop()];
   dealerHand = [deck.pop(), deck.pop()];
-  balance -= bet;
+  balance -= roundBet;
   updateBalance();
+  document.getElementById('bj-bet-display').textContent = '€' + roundBet;
   inGame = true;
   renderHands(true);
-  var canDouble = balance >= bet;
+  var canDouble = balance >= roundBet;
   setActions(false, true, true, canDouble);
 
   if (handVal(playerHand) === 21) {
@@ -840,10 +843,10 @@ function playerStand() {
 }
 
 function playerDouble() {
-  balance -= bet;
-  bet *= 2;
+  balance -= roundBet;
+  roundBet *= 2;
   updateBalance();
-  document.getElementById('bj-bet-display').textContent = '€' + bet;
+  document.getElementById('bj-bet-display').textContent = '€' + roundBet;
   playerHand.push(deck.pop());
   renderHands(true);
   if (handVal(playerHand) > 21) {
@@ -851,8 +854,6 @@ function playerDouble() {
   } else {
     playerStand();
   }
-  bet = 10;
-  document.getElementById('bj-bet-display').textContent = '€' + bet;
 }
 
 function dealerPlay() {
@@ -866,24 +867,24 @@ function dealerPlay() {
   var isDealerBJ = dealerHand.length === 2 && dv === 21;
 
   if (isPlayerBJ && !isDealerBJ) {
-    var bjWin = Math.floor(bet * 1.5);
-    balance += bet + bjWin;
+    var bjWin = Math.floor(roundBet * 1.5);
+    balance += roundBet + bjWin;
     updateBalance();
     showResult('BLACKJACK! +€' + bjWin, 'Blackjack naturale paga 3:2. Nuovo saldo: €' + balance, 'res-bj');
   } else if (dv > 21) {
-    balance += bet * 2;
+    balance += roundBet * 2;
     updateBalance();
-    showResult('HAI VINTO! +€' + bet, 'Il banco ha sforato con ' + dv + '. Nuovo saldo: €' + balance, 'res-win');
+    showResult('HAI VINTO! +€' + roundBet, 'Il banco ha sforato con ' + dv + '. Nuovo saldo: €' + balance, 'res-win');
   } else if (pv > dv) {
-    balance += bet * 2;
+    balance += roundBet * 2;
     updateBalance();
-    showResult('HAI VINTO! +€' + bet, 'Tuo ' + pv + ' batte banco ' + dv + '. Nuovo saldo: €' + balance, 'res-win');
+    showResult('HAI VINTO! +€' + roundBet, 'Tuo ' + pv + ' batte banco ' + dv + '. Nuovo saldo: €' + balance, 'res-win');
   } else if (pv === dv) {
-    balance += bet;
+    balance += roundBet;
     updateBalance();
     showResult('PAREGGIO', 'Tuo ' + pv + ' = banco ' + dv + '. Puntata rimborsata. Saldo: €' + balance, 'res-push');
   } else {
-    showResult('HAI PERSO -€' + bet, 'Tuo ' + pv + ' contro banco ' + dv + '. Nuovo saldo: €' + balance, 'res-lose');
+    showResult('HAI PERSO -€' + roundBet, 'Tuo ' + pv + ' contro banco ' + dv + '. Nuovo saldo: €' + balance, 'res-lose');
   }
   inGame = false;
   setActions(true, false, false, false);
@@ -895,7 +896,7 @@ function endRound(isPlayerBJ) {
   var dv = handVal(dealerHand);
 
   if (pv > 21) {
-    showResult('BUST! -€' + bet, 'Hai sforato con ' + pv + '. Nuovo saldo: €' + balance, 'res-lose');
+    showResult('BUST! -€' + roundBet, 'Hai sforato con ' + pv + '. Nuovo saldo: €' + balance, 'res-lose');
     inGame = false;
     setActions(true, false, false, false);
     return;
@@ -903,12 +904,12 @@ function endRound(isPlayerBJ) {
   if (isPlayerBJ) {
     var isDealerBJ = dealerHand.length === 2 && dv === 21;
     if (isDealerBJ) {
-      balance += bet;
+      balance += roundBet;
       updateBalance();
       showResult('PAREGGIO', 'Entrambi Blackjack! Puntata rimborsata. Saldo: €' + balance, 'res-push');
     } else {
-      var bjWin = Math.floor(bet * 1.5);
-      balance += bet + bjWin;
+      var bjWin = Math.floor(roundBet * 1.5);
+      balance += roundBet + bjWin;
       updateBalance();
       showResult('BLACKJACK! +€' + bjWin, 'Blackjack naturale paga 3:2. Nuovo saldo: €' + balance, 'res-bj');
     }
