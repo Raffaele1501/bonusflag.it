@@ -195,6 +195,26 @@
     }
     @media(max-width:480px){.tbl-row{grid-template-columns:1fr;}.td-stars,.td-cta{grid-column:1;}.cta-btn{width:100%;}
       .keno-board{gap:3px;}.keno-cell{font-size:0.6rem;border-radius:4px;}}
+  
+    .adm-section{background:#0e1120;border-top:1px solid rgba(255,255,255,0.05);padding:32px 48px;}
+    .adm-section-inner{max-width:1300px;margin:0 auto;display:flex;gap:40px;align-items:flex-start;flex-wrap:wrap;}
+    .adm-long-text{flex:1;min-width:260px;font-size:0.68rem;color:rgba(255,255,255,0.28);line-height:1.75;}
+    .adm-long-text a{color:rgba(255,255,255,0.4);text-decoration:none;}
+    .adm-long-text a:hover{color:var(--cyan);}
+    .adm-badges{display:flex;align-items:center;gap:20px;flex-shrink:0;flex-wrap:wrap;}
+    .adm-badge-adm{background:#1a2a5e;border:2px solid #2a4a9e;border-radius:8px;padding:8px 14px;text-align:center;}
+    .adm-badge-logo{font-family:'Montserrat',sans-serif;font-size:1.1rem;font-weight:800;color:#4d9fff;letter-spacing:2px;}
+    .adm-badge-text{font-size:0.65rem;color:rgba(255,255,255,0.4);line-height:1.6;text-align:center;}
+    .adm-badge-text p{margin:0;}
+    .adm-resp{color:rgba(255,255,255,0.55);font-weight:600;margin-top:4px!important;}
+    .adm-verde{margin-top:4px!important;color:rgba(0,229,160,0.6);}
+    .adm-verde strong{color:var(--green);}
+    .adm-badge-18{width:52px;height:52px;border-radius:50%;border:2.5px solid #d4a700;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#d4a700;flex-shrink:0;}
+    .adm-badge-timone{display:flex;flex-direction:column;align-items:center;gap:4px;flex-shrink:0;}
+    .adm-badge-timone svg{width:52px;height:52px;}
+    .adm-badge-timone span{font-size:0.6rem;font-weight:700;letter-spacing:1px;color:#c8a000;}
+    @media(max-width:900px){.adm-section{padding:24px 20px;}.adm-section-inner{flex-direction:column;gap:24px;}.adm-badges{justify-content:center;width:100%;}}
+
   </style>
 </head>
 <body>
@@ -690,6 +710,47 @@
   </div>
   <p class="warning">Il gioco è vietato ai minori di 18 anni e può causare dipendenza patologica. Per assistenza chiama il Numero Verde gratuito <strong>800 558 822</strong>. BonusFlag.it fornisce esclusivamente confronti informativi tra operatori autorizzati ADM e non gestisce gioco d'azzardo diretto.</p>
 </footer>
+<section class="adm-section">
+  <div class="adm-section-inner">
+    <p class="adm-long-text">Questa pagina non presenta pubblicità e non è un sito di scommesse né di casinò, ma mette a confronto a titolo informativo e comparativo le varie offerte dei concessionari da noi selezionati con regolare licenza d'esercizio rilasciata dall'Agenzia delle Dogane e dei Monopoli italiana. Vi ricordiamo che tutta la lista completa di concessioni autorizzati in Italia la si può consultare sul sito di ADM. Il servizio, come indicato dall'Autorità per le garanzie nelle comunicazioni ai sensi dell'art. 5.6 delle Linee guida sulle modalità attuative dell'art. 9 del D.L. 12/07/2018 n. 87 convertito in Legge n. 98 del 09/08/2018, i servizi informativi di comparazione di quote o offerte commerciali dei diversi competitor non sono da considerarsi come forme di pubblicità, purché effettuate nel rispetto dei principi di continenza, non ingannevolezza e trasparenza. Il sito e la società che forniscono il servizio non sono responsabili per informazioni errate su varie offerte. Consigliamo sempre al giocatore di esaminare i termini e le condizioni direttamente sui siti elencati. Info sul gioco responsabile: <a href="https://www.gioca-responsabile.it" target="_blank" rel="noopener">www.gioca-responsabile.it</a>. Informiamo inoltre che tutti i giochi di scommesse comportano un alto rischio di dipendenza e di perdita.</p>
+    <div class="adm-badges">
+      <div class="adm-badge-adm">
+        <span class="adm-badge-logo">ADM</span>
+      </div>
+      <div class="adm-badge-text">
+        <p>Il gioco è vietato ai minori</p>
+        <p>e può causare dipendenza patologica.</p>
+        <p class="adm-resp">Gioca Responsabilmente.</p>
+        <p class="adm-verde">Numero Verde Ludopatia: <strong>800 151 000</strong></p>
+      </div>
+      <div class="adm-badge-18">18+</div>
+      <div class="adm-badge-timone">
+        <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="ADM Timone">
+          <circle cx="30" cy="30" r="28" stroke="#c8a000" stroke-width="2.5"/>
+          <circle cx="30" cy="30" r="8" stroke="#c8a000" stroke-width="2.5"/>
+          <line x1="30" y1="2" x2="30" y2="22" stroke="#c8a000" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="30" y1="38" x2="30" y2="58" stroke="#c8a000" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="2" y1="30" x2="22" y2="30" stroke="#c8a000" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="38" y1="30" x2="58" y2="30" stroke="#c8a000" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="6.1" y1="6.1" x2="20.5" y2="20.5" stroke="#c8a000" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="39.5" y1="39.5" x2="53.9" y2="53.9" stroke="#c8a000" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="53.9" y1="6.1" x2="39.5" y2="20.5" stroke="#c8a000" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="20.5" y1="39.5" x2="6.1" y2="53.9" stroke="#c8a000" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="30" cy="2" r="3.5" fill="#c8a000"/>
+          <circle cx="30" cy="58" r="3.5" fill="#c8a000"/>
+          <circle cx="2" cy="30" r="3.5" fill="#c8a000"/>
+          <circle cx="58" cy="30" r="3.5" fill="#c8a000"/>
+          <circle cx="7.5" cy="7.5" r="3.5" fill="#c8a000"/>
+          <circle cx="52.5" cy="52.5" r="3.5" fill="#c8a000"/>
+          <circle cx="52.5" cy="7.5" r="3.5" fill="#c8a000"/>
+          <circle cx="7.5" cy="52.5" r="3.5" fill="#c8a000"/>
+        </svg>
+        <span>ADM</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <script>
 (function(){
